@@ -1,0 +1,4826 @@
+{
+  "major_alerts": [
+    {
+      "fingerprint": "7690976bf510c10c95",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "加拿大成立首間外國間諜機構以掌握戰略自主權",
+      "summary_zh": "加拿大宣布設立類似英國MI6的間諜機構，強調自主決策與地緣政治轉變。",
+      "raw_title": "Canada launches first foreign spy agency ‘to determine own destiny’",
+      "impact_level": 10,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振",
+        "🌍 重大地緣/國家級事件"
+      ],
+      "reasoning_zh": "加拿大正式宣布設立外國間諜機構，具重大地緣政治影響",
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+          "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
+          "authority": "tier1"
+        },
+        {
+          "name": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html",
+          "title": "Canada Will Create Its First Foreign Spy Agency, Carney Says",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 2,
+      "notified": true,
+      "created_at": "2026-12-10T21:20:10+00:00",
+      "updated_at": "2026-12-10T21:20:10+00:00"
+    },
+    {
+      "fingerprint": "83bec06e31ef6a6957",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "美國官員指中國測試新型太空武器",
+      "summary_zh": "中國被指測試新型太空武器，提升美軍在太空軍事領域的警覺。",
+      "raw_title": "US official: China tested a new kind of space weapon nobody else has",
+      "impact_level": 10,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振",
+        "🌍 重大地緣/國家級事件"
+      ],
+      "reasoning_zh": "一線外媒報導具備軍事戰略級影響，涉及太空軍備競爭",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+          "title": "US official: China tested a new kind of space weapon nobody else has",
+          "authority": "tier1"
+        },
+        {
+          "name": "CNBC Markets & World",
+          "url": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
+          "title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 2,
+      "notified": true,
+      "created_at": "2026-12-07T16:11:00+00:00",
+      "updated_at": "2026-12-07T16:11:00+00:00"
+    },
+    {
+      "fingerprint": "7ad81037a88d6f7e19",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "以色列將由埃森科特組建新政府取代內塔尼亞胡",
+      "summary_zh": "以色列中心右翼領袖宣布將組建新政府，接替內塔尼亞胡出任總理。",
+      "raw_title": "Gadi Eisenkot Says He Is Ready to Form Government in Israel",
+      "impact_level": 10,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振",
+        "⚡ 巨頭高層/結構劇變"
+      ],
+      "reasoning_zh": "內塔尼亞胡將被取代，屬重大政局變動",
+      "sources": [
+        {
+          "name": "NYT World",
+          "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government",
+          "title": "Gadi Eisenkot Says He Is Ready to Form Government in Israel",
+          "authority": "tier1"
+        },
+        {
+          "name": "CNBC Markets & World",
+          "url": "https://www.cnbc.com/2026/12/06/israels-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval.html",
+          "title": "Israel's Eisenkot says he has formed a new government for parliament approval",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 2,
+      "notified": true,
+      "created_at": "2026-12-06T23:25:26+00:00",
+      "updated_at": "2026-12-06T23:25:26+00:00"
+    },
+    {
+      "fingerprint": "fbc56ca84f13e1b01c",
+      "kind": "major",
+      "domain": "科學・能源",
+      "title_zh": "NSA建議立即轉向後量子加密系統",
+      "summary_zh": "美國國家安全局呼籲立即部署後量子加密，以應對量子計算對現有加密的威脅。",
+      "raw_title": "NSA advises immediate transition to post-quantum cryptography",
+      "impact_level": 10,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔬 關鍵技術/科學突破",
+        "🏛️ 一線權威外媒",
+        "🔥 HN 2639 pts"
+      ],
+      "reasoning_zh": "後量子加密為全球數位安全關鍵轉折點，具顛覆性影響",
+      "sources": [
+        {
+          "name": "Hacker News 核彈高分榜 (>800pts)",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "title": "NSA advises immediate transition to post-quantum cryptography",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 1,
+      "notified": true,
+      "created_at": "2026-12-03T18:53:14+00:00",
+      "updated_at": "2026-12-03T18:53:14+00:00"
+    },
+    {
+      "fingerprint": "19762616c89c046985",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "伊朗無人機襲擊科威特致兩名義大利人喪生",
+      "summary_zh": "伊朗對科威特的無人機襲擊造成兩名義大利人死亡，反映地區軍事緊張。",
+      "raw_title": "Two Italians Killed in Iranian Drone Attack on Kuwait, Officials Say",
+      "impact_level": 10,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振",
+        "🌍 重大地緣/國家級事件"
+      ],
+      "reasoning_zh": "官方確認襲擊致死，屬國際衝突直接傷亡",
+      "sources": [
+        {
+          "name": "NYT World",
+          "url": "https://www.nytimes.com/2026/11/26/world/middleeast/italians-killed-iran-drone-attack-kuwait.html",
+          "title": "Two Italians Killed in Iranian Drone Attack on Kuwait, Officials Say",
+          "authority": "tier1"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss",
+          "title": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 2,
+      "notified": true,
+      "created_at": "2026-11-27T00:15:59+00:00",
+      "updated_at": "2026-11-27T00:15:59+00:00"
+    }
+  ],
+  "major_archived": [
+    {
+      "fingerprint": "825f4f0ba92dea894f",
+      "kind": "major",
+      "domain": "AI・科技巨頭",
+      "title_zh": "OpenAI 推出可直接處理音視訊的 GPT-6.3 Astra",
+      "summary_zh": "OpenAI 公布新AI模型GPT-6.3 Astra，首次能原生感知音訊與視訊。",
+      "raw_title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振",
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "OpenAI正式宣布新AI模型具備原生音視訊處理能力",
+      "sources": [
+        {
+          "name": "CNBC Tech",
+          "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+          "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+          "authority": "tier1"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 2,
+      "notified": false,
+      "created_at": "2026-12-12T03:59:16+00:00",
+      "updated_at": "2026-12-12T03:59:16+00:00"
+    },
+    {
+      "fingerprint": "d36a96ad1dd1c90e9a",
+      "kind": "major",
+      "domain": "半導體・晶片",
+      "title_zh": "Cloudflare 被迫從比利時移除 1.1.1.1 服務",
+      "summary_zh": "Cloudflare 因當地政策調整，主動撤除其DNS服務入口點。",
+      "raw_title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "📌 重要產業/政策動態",
+        "🏛️ 一線權威外媒",
+        "🔥 HN 1195 pts"
+      ],
+      "reasoning_zh": "Cloudflare正式公告服務調整，具產業影響",
+      "sources": [
+        {
+          "name": "Hacker News 核彈高分榜 (>800pts)",
+          "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+          "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 1,
+      "notified": false,
+      "created_at": "2026-12-12T03:59:16+00:00",
+      "updated_at": "2026-12-12T03:59:16+00:00"
+    },
+    {
+      "fingerprint": "817f283d65d9a9d83c",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "以國新任總理Gadi Eisenkot上任可能改變對巴勒斯坦政策",
+      "summary_zh": "新任總理組閣面臨對巴勒斯坦政策壓力，國家形象亟待修復。",
+      "raw_title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振",
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "新總理上任屬正式政治變動，具政策影響力",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+          "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+          "authority": "tier1"
+        },
+        {
+          "name": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
+          "title": "Israel’s Eisenkot Plans a Sharp Course Change. He’ll Need to Work Fast.",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 2,
+      "notified": false,
+      "created_at": "2026-12-11T10:57:47+00:00",
+      "updated_at": "2026-12-11T10:57:47+00:00"
+    },
+    {
+      "fingerprint": "e508a7c759b5f35d55",
+      "kind": "major",
+      "domain": "AI・科技巨頭",
+      "title_zh": "谷歌全球推進Gemini工作型AI代理",
+      "summary_zh": "谷歌推出可執行Google Workspace任務的Gemini AI代理，並允許用戶建立專屬Minis AI代理。",
+      "raw_title": "Google is rolling out its Gemini AI agent for work",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 3 家信源共振",
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "多一線外媒報導，內容具體且為正式產品動態",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+          "title": "Google is rolling out its Gemini AI agent for work",
+          "authority": "tier1"
+        },
+        {
+          "name": "9to5Google",
+          "url": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/",
+          "title": "‘Gemini agent’ and ‘minis’ for business are coming to Google Workspace",
+          "authority": "insider_media"
+        },
+        {
+          "name": "CNBC Tech",
+          "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
+          "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 3,
+      "notified": false,
+      "created_at": "2026-12-09T14:59:51+00:00",
+      "updated_at": "2026-12-09T14:59:51+00:00"
+    },
+    {
+      "fingerprint": "13602364d07301499a",
+      "kind": "major",
+      "domain": "半導體・晶片",
+      "title_zh": "Rivian推出專用機器車將投入Uber路網",
+      "summary_zh": "Rivian發表D2機器車，計畫於2028年在舊金山與邁阿密投入Uber路網。",
+      "raw_title": "Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振",
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "具體產品與部署計畫，由一線媒體報導",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv",
+          "title": "Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network",
+          "authority": "tier1"
+        },
+        {
+          "name": "TechMeme",
+          "url": "https://www.techmeme.com/261209/p30#a261209p30",
+          "title": "Rivian unveils the D2, a purpose-built robotaxi based on its R2 SUV, and plans to deploy 10K on Uber's network, starting in San Francisco and Miami in 2028 (Andrew J. Hawkins/The Verge)",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 2,
+      "notified": false,
+      "created_at": "2026-12-09T14:59:51+00:00",
+      "updated_at": "2026-12-09T14:59:51+00:00"
+    },
+    {
+      "fingerprint": "1e9c42937ebd1af3a7",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "伊朗因流感與氣體短缺實施全國停電",
+      "summary_zh": "伊朗為控制流感爆發並節省燃料，宣布全國停電以應對冬季需求壓力。",
+      "raw_title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振",
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "政府正式宣布重大公共應變措施",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+          "title": "Iran in public shutdown over flu outbreak and gas shortages",
+          "authority": "tier1"
+        },
+        {
+          "name": "CNBC Markets & World",
+          "url": "https://www.cnbc.com/2026/12/09/iran-shutdown-flu-fuel-shortage.html",
+          "title": "Iran orders nationwide shutdown amid flu surge and fuel shortages",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 2,
+      "notified": false,
+      "created_at": "2026-12-09T14:59:51+00:00",
+      "updated_at": "2026-12-09T14:59:51+00:00"
+    },
+    {
+      "fingerprint": "00217acda9258ecffd",
+      "kind": "major",
+      "domain": "AI・科技巨頭",
+      "title_zh": "《紐約時報》對太空艙AI部門提版權侵權訴訟",
+      "summary_zh": "《紐約時報》控訴太空艙AI部門未授權使用新聞內容訓練生成式AI。",
+      "raw_title": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振",
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "一線外媒報導具體訴訟事實，屬AI產業重大法律事件",
+      "sources": [
+        {
+          "name": "NYT Technology",
+          "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
+          "title": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement",
+          "authority": "tier1"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+          "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 2,
+      "notified": false,
+      "created_at": "2026-12-09T02:16:04+00:00",
+      "updated_at": "2026-12-09T02:16:04+00:00"
+    },
+    {
+      "fingerprint": "f0090bdbe9eb04cecb",
+      "kind": "major",
+      "domain": "科學・能源",
+      "title_zh": "NASA羅曼太空望遠鏡釋出首張銀河中心高解析影像",
+      "summary_zh": "羅曼太空望遠鏡成功拍攝銀心與船帆星雲等關鍵天體影像。",
+      "raw_title": "Here are the first photos from NASA’s new Roman Space Telescope",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振",
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "NASA正式發布太空望遠鏡首張科學影像，具實質科研影響",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+          "title": "Here are the first photos from NASA’s new Roman Space Telescope",
+          "authority": "tier1"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+          "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 2,
+      "notified": false,
+      "created_at": "2026-12-08T05:06:33+00:00",
+      "updated_at": "2026-12-08T05:06:33+00:00"
+    },
+    {
+      "fingerprint": "5c2dc543b258690639",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "特斯拉與太空探索科技終止合併談判",
+      "summary_zh": "特斯拉與太空探索科技終止合併談判，股東批准難度被視為主要障礙。",
+      "raw_title": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 3 家信源共振",
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "外媒三源獨立報導，明確指出合併談判終止且有股東批准難度",
+      "sources": [
+        {
+          "name": "NYT Technology",
+          "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
+          "title": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
+          "authority": "tier1"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/transportation/1051133/tesla-and-spacex-give-up-on-their-mega-merger",
+          "title": "Tesla and SpaceX give up on their mega merger",
+          "authority": "tier1"
+        },
+        {
+          "name": "CNBC Markets & World",
+          "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+          "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 3,
+      "notified": false,
+      "created_at": "2026-12-07T16:11:00+00:00",
+      "updated_at": "2026-12-07T16:11:00+00:00"
+    },
+    {
+      "fingerprint": "045d150a6b3dca6269",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "以軍 Eisenkot 面臨推翻內塔尼亞胡的議會投票",
+      "summary_zh": "Eisenkot 政府將在未來一周面臨關鍵議會投票，內部協調可能引發不穩。",
+      "raw_title": "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振",
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "兩大一線外媒報導，涉及政府更迭與內閣穩定性",
+      "sources": [
+        {
+          "name": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+          "title": "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu",
+          "authority": "tier1"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+          "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 2,
+      "notified": false,
+      "created_at": "2026-12-07T16:11:00+00:00",
+      "updated_at": "2026-12-07T16:11:00+00:00"
+    },
+    {
+      "fingerprint": "e2f8fa1d4fba5b8683",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "以色列對手領袖宣佈準備組閣取代內塔尼亞胡",
+      "summary_zh": "反對黨領袖表示若能組建脆弱聯盟，將在幾天內取代內塔尼亞胡出任總理。",
+      "raw_title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振",
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "外媒獨立報導，具備政治變革實質影響",
+      "sources": [
+        {
+          "name": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+          "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+          "authority": "tier1"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+          "title": "Eisenkot says he's ready to form Israeli government",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 2,
+      "notified": false,
+      "created_at": "2026-12-07T04:34:33+00:00",
+      "updated_at": "2026-12-07T04:34:33+00:00"
+    },
+    {
+      "fingerprint": "fbe4e4a31543036b64",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "吉布提總統連任第三屆總統",
+      "summary_zh": "阿達馬·巴羅在緊張選舉中贏得第三屆總統任期。",
+      "raw_title": "Gambian president wins third term in tight election",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振",
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "一線外媒報導確切選舉結果，具國際政治意義",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+          "title": "Gambian president wins third term in tight election",
+          "authority": "tier1"
+        },
+        {
+          "name": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
+          "title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 2,
+      "notified": false,
+      "created_at": "2026-12-06T23:25:26+00:00",
+      "updated_at": "2026-12-06T23:25:26+00:00"
+    },
+    {
+      "fingerprint": "142633ec541c82f83b",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "也門胡塞武裝襲擊沙特首都辦公大樓",
+      "summary_zh": "胡塞武裝第五次襲擊利雅得辦公大樓，未造成人員傷亡。",
+      "raw_title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振"
+      ],
+      "reasoning_zh": "持續襲擊沙特，反映區域衝突升溫",
+      "sources": [
+        {
+          "name": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+          "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+          "authority": "tier1"
+        },
+        {
+          "name": "CNBC Markets & World",
+          "url": "https://www.cnbc.com/2026/12/06/drone-strikes-riyadh-faisaliah-tower.html",
+          "title": "A skyscraper in Saudi Arabia’s capital is hit by Iran-backed Houthis as regional tensions rise",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 2,
+      "notified": false,
+      "created_at": "2026-12-06T23:25:26+00:00",
+      "updated_at": "2026-12-06T23:25:26+00:00"
+    },
+    {
+      "fingerprint": "d450a290ee4dd4c7ae",
+      "kind": "major",
+      "domain": "半導體・晶片",
+      "title_zh": "Cloudflare 2027年全面轉向後量子加密",
+      "summary_zh": "Cloudflare宣布2027年將完全採用後量子加密技術以強化網路安全。",
+      "raw_title": "Cloudflare will be fully post-quantum in 2027",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "📌 重要產業/政策動態",
+        "🏛️ 一線權威外媒",
+        "🔥 HN 919 pts"
+      ],
+      "reasoning_zh": "具體時間與技術轉型，為產業級安全政策決策",
+      "sources": [
+        {
+          "name": "Hacker News 核彈高分榜 (>800pts)",
+          "url": "https://blog.cloudflare.com/project-quantum-leap/",
+          "title": "Cloudflare will be fully post-quantum in 2027",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 1,
+      "notified": false,
+      "created_at": "2026-12-06T00:32:50+00:00",
+      "updated_at": "2026-12-06T00:32:50+00:00"
+    },
+    {
+      "fingerprint": "53267860c280ef0d54",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "美駐聯合國大使獲任命為白宮新聞秘書",
+      "summary_zh": "Mike Waltz將接任白宮新聞秘書，此前曾任國安顧問並因誤加記者至敏感對話群組引發關注。",
+      "raw_title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振",
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "官方職務任命，具備政府人事重大變動實質影響",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+          "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+          "authority": "tier1"
+        },
+        {
+          "name": "CNBC Markets & World",
+          "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+          "title": "Trump names Michael Waltz as White House press secretary",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 2,
+      "notified": false,
+      "created_at": "2026-12-05T09:45:42+00:00",
+      "updated_at": "2026-12-05T09:45:42+00:00"
+    },
+    {
+      "fingerprint": "023199023014113f9a",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "加拿大放棄2030碳排目標轉向基建投資",
+      "summary_zh": "加拿大總理卡尼表示先前氣候目標已不具可行性，轉而推動基建投資。",
+      "raw_title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振",
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "一線外媒報導加拿大官方放棄碳排目標，政策轉向投資",
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+          "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+          "authority": "tier1"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+          "title": "Carney abandons 2030 climate target as his major projects bill advances",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 2,
+      "notified": false,
+      "created_at": "2026-12-04T09:52:11+00:00",
+      "updated_at": "2026-12-04T09:52:11+00:00"
+    },
+    {
+      "fingerprint": "5a6cc317921c1ed9d5",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "委內瑞拉2024總統選舉結果爭議，戈麥斯返國",
+      "summary_zh": "戈麥斯被視為爭議選舉的合法勝選者，對馬杜羅主張的勝選提出反駁。",
+      "raw_title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振",
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "主流媒體報導爭議選舉結果與候選人歸國",
+      "sources": [
+        {
+          "name": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
+          "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
+          "authority": "tier1"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+          "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 2,
+      "notified": false,
+      "created_at": "2026-12-04T09:52:11+00:00",
+      "updated_at": "2026-12-04T09:52:11+00:00"
+    },
+    {
+      "fingerprint": "5d0d44aebe39690689",
+      "kind": "major",
+      "domain": "AI・科技巨頭",
+      "title_zh": "Uber與現代汽車在拉斯維加斯啟動無人駕駛接駁服務",
+      "summary_zh": "拉斯維加斯將推出三項無人駕駛接駁服務，標誌自動運輸普及化。",
+      "raw_title": "Uber and Hyundai Begin Driverless Taxi Rides in Las Vegas",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振",
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "多信源確認Uber與現代汽車正式啟動無人駕駛服務，具產業影響",
+      "sources": [
+        {
+          "name": "NYT Technology",
+          "url": "https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html",
+          "title": "Uber and Hyundai Begin Driverless Taxi Rides in Las Vegas",
+          "authority": "tier1"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
+          "title": "You can now hail a robotaxi through Uber in Las Vegas",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 2,
+      "notified": false,
+      "created_at": "2026-12-02T17:15:11+00:00",
+      "updated_at": "2026-12-02T17:15:11+00:00"
+    },
+    {
+      "fingerprint": "b5f86109415a380712",
+      "kind": "major",
+      "domain": "AI・科技巨頭",
+      "title_zh": "Meta禁止未標示的實景AI內容進入推薦流",
+      "summary_zh": "Meta擴大AI內容標註規則，禁止未標示的實景AI圖像進入推薦頁。",
+      "raw_title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振",
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "Meta正式公告AI內容標註政策，具重大平台治理影響",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+          "authority": "tier1"
+        },
+        {
+          "name": "TechMeme",
+          "url": "https://www.techmeme.com/261202/p27#a261202p27",
+          "title": "Meta expands AI labeling requirements to include AI-generated photorealistic images and bans \"unlabeled realistic AI content\" from appearing in recommendations (Jess Weatherbed/The Verge)",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 2,
+      "notified": false,
+      "created_at": "2026-12-02T17:15:11+00:00",
+      "updated_at": "2026-12-02T17:15:11+00:00"
+    },
+    {
+      "fingerprint": "46b3496990c1c7b829",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "聯合國指以軍在黎巴嫩戰爭中可能違法",
+      "summary_zh": "UN報告稱以軍與海闊群可能皆違法，以方否認。",
+      "raw_title": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振"
+      ],
+      "reasoning_zh": "UN正式調查結果，具國際影響力",
+      "sources": [
+        {
+          "name": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
+          "title": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says",
+          "authority": "tier1"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+          "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 2,
+      "notified": false,
+      "created_at": "2026-12-01T21:56:50+00:00",
+      "updated_at": "2026-12-01T21:56:50+00:00"
+    },
+    {
+      "fingerprint": "b5adfa94f79d44433f",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "以方極端分子焚燒西岸兩間教堂",
+      "summary_zh": "西岸兩教堂遭破壞焚燒，美國稱為恐怖襲擊。",
+      "raw_title": "Israeli Extremists Attack 2 Churches in West Bank",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振"
+      ],
+      "reasoning_zh": "涉及國際衝突與外交譴責，具重大地緣影響",
+      "sources": [
+        {
+          "name": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+          "title": "Israeli Extremists Attack 2 Churches in West Bank",
+          "authority": "tier1"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+          "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 2,
+      "notified": false,
+      "created_at": "2026-12-01T21:56:50+00:00",
+      "updated_at": "2026-12-01T21:56:50+00:00"
+    },
+    {
+      "fingerprint": "d2a2dbc440428377d9",
+      "kind": "major",
+      "domain": "半導體・晶片",
+      "title_zh": "Intel 正式宣佈 Core Ultra 系列 4 來襲",
+      "summary_zh": "Intel 透過官方 X 帳號發布首支 Nova Lake-S 芯片預告，標誌新一代處理器即將推出。",
+      "raw_title": "Intel Posts Its First Official Core Ultra Series 4 Teaser On X, Saying The Nova Lake-S Chips Are Arriving Soon",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 3 家信源共振",
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "官方 X 帳號發布正式預告，產品名稱與架構明確",
+      "sources": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/intel-posts-its-first-official-core-ultra-series-4-teaser-on-x/",
+          "title": "Intel Posts Its First Official Core Ultra Series 4 Teaser On X, Saying The Nova Lake-S Chips Are Arriving Soon",
+          "authority": "leak_aggregator"
+        },
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/cpus/intel-teases-next-gen-nova-lake-cpus-as-intel-core-ultra-series-4-chips-are-arriving-soon-expected-to-be-revealed-in-january",
+          "title": "Intel teases next-gen Nova Lake CPUs as Intel Core Ultra Series 4",
+          "authority": "specialist_media"
+        },
+        {
+          "name": "TechPowerUp",
+          "url": "https://www.techpowerup.com/355383/intel-posts-first-teaser-video-of-core-ultra-series-4-processors",
+          "title": "Intel Posts First Teaser Video of Core Ultra Series 4 Processors",
+          "authority": "specialist_media"
+        }
+      ],
+      "source_count": 3,
+      "notified": false,
+      "created_at": "2026-12-01T21:56:50+00:00",
+      "updated_at": "2026-12-01T21:56:50+00:00"
+    },
+    {
+      "fingerprint": "0bec0ffb2d60e8cb3f",
+      "kind": "major",
+      "domain": "半導體・晶片",
+      "title_zh": "AI輔助開源NVIDIA驅動提升Linux效能達23%",
+      "summary_zh": "新開源NVIDIA驅動在Linux系統中實現最高23%效能提升，具備產業影響力。",
+      "raw_title": "AI-Assisted Open-Source NVIDIA Driver Boosts Linux GPU Performance by Up To 23%",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振",
+        "📌 重要產業/政策動態",
+        "🔥 HN 821 pts"
+      ],
+      "reasoning_zh": "開源驅動具明確性能數據，屬可驗證技術突破",
+      "sources": [
+        {
+          "name": "TechPowerUp",
+          "url": "https://www.techpowerup.com/355342/ai-assisted-open-source-nvidia-driver-boosts-linux-gpu-performance-by-up-to-23",
+          "title": "AI-Assisted Open-Source NVIDIA Driver Boosts Linux GPU Performance by Up To 23%",
+          "authority": "specialist_media"
+        },
+        {
+          "name": "Hacker News 核彈高分榜 (>800pts)",
+          "url": "https://github.com/QuixiAI/nvdriver",
+          "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 2,
+      "notified": false,
+      "created_at": "2026-12-01T03:30:32+00:00",
+      "updated_at": "2026-12-01T03:30:32+00:00"
+    },
+    {
+      "fingerprint": "39d8dcb73d8d6a596f",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "杜特爾特面臨國際法院人道罪指控",
+      "summary_zh": "菲律賓前總統杜特爾特被控對藥物掃描暴力犯下人道罪。",
+      "raw_title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振",
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "國際法院正式對杜特爾特提出人道罪指控，具重大國際影響。",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+          "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+          "authority": "tier1"
+        },
+        {
+          "name": "NYT World",
+          "url": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
+          "title": "What to Know About Rodrigo Duterte’s Trial at the I.C.C.",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 2,
+      "notified": false,
+      "created_at": "2026-11-30T02:45:02+00:00",
+      "updated_at": "2026-11-30T02:45:02+00:00"
+    },
+    {
+      "fingerprint": "d8f8ea283798ecd8ce",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "金正恩將訪華，中國習近平邀請",
+      "summary_zh": "朝鮮領導人金正恩將受中國邀請訪問，雙方將進行高層會談。",
+      "raw_title": "Kim Jong Un to visit China, says state media",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振",
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "朝中領導人互訪屬重大外交事件，具地緣政治意義。",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+          "title": "Kim Jong Un to visit China, says state media",
+          "authority": "tier1"
+        },
+        {
+          "name": "CNBC Markets & World",
+          "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+          "title": "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 2,
+      "notified": false,
+      "created_at": "2026-11-30T02:45:02+00:00",
+      "updated_at": "2026-11-30T02:45:02+00:00"
+    },
+    {
+      "fingerprint": "12ac9af1fb23c072c5",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "內塔尼亞胡提出以軍統一政府由艾森科特任首相",
+      "summary_zh": "內塔尼亞胡提出與對手艾森科特組閣，由其首任首相。",
+      "raw_title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振",
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "外媒獨立報導具體政府組閣安排，屬重大政經動態",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+          "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+          "authority": "tier1"
+        },
+        {
+          "name": "NYT World",
+          "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
+          "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 2,
+      "notified": false,
+      "created_at": "2026-11-29T03:47:18+00:00",
+      "updated_at": "2026-11-29T03:47:18+00:00"
+    },
+    {
+      "fingerprint": "3399aa00713291d3ee",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "以軍攻襲加薩診所致兩名工人死亡",
+      "summary_zh": "人道組織譴責攻擊，以方稱擊斃哈馬斯人員。",
+      "raw_title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振",
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "雙一線外媒報導，具體事件與雙方說法明確",
+      "sources": [
+        {
+          "name": "NYT World",
+          "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
+          "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
+          "authority": "tier1"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+          "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 2,
+      "notified": false,
+      "created_at": "2026-11-28T17:55:01+00:00",
+      "updated_at": "2026-11-28T17:55:01+00:00"
+    },
+    {
+      "fingerprint": "6b63bdaa0cc3e1c72d",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "阿根廷未阻擋福克蘭群島油井開發",
+      "summary_zh": "英國呼籲停止經濟壓力，國際法庭裁決支持英國權益。",
+      "raw_title": "Argentina fails to block oil drilling off Falkland Islands",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振",
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "國際法庭裁決具體，涉及主權與經濟戰爭",
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
+          "title": "Argentina fails to block oil drilling off Falkland Islands",
+          "authority": "tier1"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+          "title": "Argentina's bid to stop Falklands oil drilling rejected",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 2,
+      "notified": false,
+      "created_at": "2026-11-28T17:55:01+00:00",
+      "updated_at": "2026-11-28T17:55:01+00:00"
+    },
+    {
+      "fingerprint": "d5ff4826e0957fbd6e",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "加拿大最高法院支持魁北克宗教符號禁令",
+      "summary_zh": "加拿大最高法院維持魁北克公職人員禁戴宗教標誌的世俗主義法律。",
+      "raw_title": "Canada’s Top Court Lets Quebec Use Controversial Measure for Secularism Law",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 3 家信源共振",
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "三間一線外媒報導具體法律裁決，具實質政策影響",
+      "sources": [
+        {
+          "name": "NYT World",
+          "url": "https://www.nytimes.com/2026/11/27/world/canada/canada-supreme-court-quebec-religion-bill-21.html",
+          "title": "Canada’s Top Court Lets Quebec Use Controversial Measure for Secularism Law",
+          "authority": "tier1"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols",
+          "title": "Canada’s top court upholds Quebec law barring public sector workers from wearing religious symbols",
+          "authority": "tier1"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss",
+          "title": "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 3,
+      "notified": false,
+      "created_at": "2026-11-27T18:39:52+00:00",
+      "updated_at": "2026-11-27T18:39:52+00:00"
+    },
+    {
+      "fingerprint": "76bc11ff31ec4d5f30",
+      "kind": "major",
+      "domain": "AI・科技巨頭",
+      "title_zh": "黃仁勳回任 Nvidia 董座，Denny's 語氣熱烈支持",
+      "summary_zh": "黃仁勳辭職後回任 Nvidia 董事長，Denny's 發表支持聲明。",
+      "raw_title": "Jensen Huang Is Back, and So Is His Plaque at Denny’s",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 3 家信源共振",
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "黃仁勳回任已確認，Denny's 官方聲明為一線外媒報導",
+      "sources": [
+        {
+          "name": "NYT Technology",
+          "url": "https://www.nytimes.com/2026/11/26/business/dennys-jensen-huang-nvidia-plaque.html",
+          "title": "Jensen Huang Is Back, and So Is His Plaque at Denny’s",
+          "authority": "tier1"
+        },
+        {
+          "name": "CNBC Tech",
+          "url": "https://www.cnbc.com/2026/11/26/dennys-jensen-huang-nvidia.html",
+          "title": "‘Your booth is waiting’: Denny’s welcomes Jensen Huang back as Nvidia CEO",
+          "authority": "tier1"
+        },
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/big-tech/dennys-touts-renewed-support-for-nvidia-ceo-jensen-huang-following-reinstatement-says-some-things-you-just-dont-take-off-the-menu",
+          "title": "Denny’s touts renewed support for Nvidia CEO Jensen Huang following reinstatement",
+          "authority": "specialist_media"
+        }
+      ],
+      "source_count": 3,
+      "notified": false,
+      "created_at": "2026-11-27T00:15:59+00:00",
+      "updated_at": "2026-11-27T00:15:59+00:00"
+    },
+    {
+      "fingerprint": "595a0152c59ad3d2eb",
+      "kind": "major",
+      "domain": "AI・科技巨頭",
+      "title_zh": "通義千問 GLM-5.4 推出首個迴圈轉換器",
+      "summary_zh": "通義千問發布 GLM-5.4，引入首個迴圈轉換器，推動編碼能力進化。",
+      "raw_title": "GLM-5.4: Toward generalized coding with our first loop transformer",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "📌 重要產業/政策動態",
+        "🏛️ 一線權威外媒",
+        "🔥 HN 1179 pts"
+      ],
+      "reasoning_zh": "GLM-5.4 為具體產品發布，技術細節明確，屬AI領域重大進展",
+      "sources": [
+        {
+          "name": "Hacker News 核彈高分榜 (>800pts)",
+          "url": "https://z.ai/blog/glm-5.4",
+          "title": "GLM-5.4: Toward generalized coding with our first loop transformer",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 1,
+      "notified": false,
+      "created_at": "2026-11-26T05:25:48+00:00",
+      "updated_at": "2026-11-26T05:25:48+00:00"
+    },
+    {
+      "fingerprint": "17b1d0f11fbb853d3f",
+      "kind": "major",
+      "domain": "AI・科技巨頭",
+      "title_zh": "1Password 公告內部安全事件 資料遭竊",
+      "summary_zh": "1Password 宣布員工 GitHub 帳戶遭入侵，部分用戶姓名與電郵被取得，但帳戶內容未受影響。",
+      "raw_title": "1Password confirms security incident, here’s what you need to know",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振",
+        "📌 重要產業/政策動態",
+        "🔥 HN 1286 pts"
+      ],
+      "reasoning_zh": "官方公告具體揭露事件與影響範圍，有硬證據支持",
+      "sources": [
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/11/25/1password-confirms-security-incident-heres-what-you-need-to-know/",
+          "title": "1Password confirms security incident, here’s what you need to know",
+          "authority": "insider_media"
+        },
+        {
+          "name": "Hacker News 核彈高分榜 (>800pts)",
+          "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
+          "title": "1Password Security Incident",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 2,
+      "notified": false,
+      "created_at": "2026-11-26T05:25:48+00:00",
+      "updated_at": "2026-11-26T05:25:48+00:00"
+    },
+    {
+      "fingerprint": "b084456955b8a2459e",
+      "kind": "major",
+      "domain": "半導體・晶片",
+      "title_zh": "FCC核准太空部署100萬AI晶片衛星",
+      "summary_zh": "美國聯邦通訊委員會批准太空部署載有AI晶片的衛星，屬重大科技動向。",
+      "raw_title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 3 家信源共振",
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "FCC正式核准太空部署AI衛星，具產業影響力且有外媒證實",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
+          "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
+          "authority": "tier1"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/",
+          "title": "The FCC has authorized SpaceX to deploy 1 million satellites",
+          "authority": "tier1"
+        },
+        {
+          "name": "CNBC Tech",
+          "url": "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html",
+          "title": "SpaceX wins FCC approval to deploy 1 million orbital data center satellites",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 3,
+      "notified": false,
+      "created_at": "2026-11-25T23:27:41+00:00",
+      "updated_at": "2026-11-25T23:27:41+00:00"
+    },
+    {
+      "id": 269,
+      "fingerprint": "48f320670c1bb869a4",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "華為被指盜取美商機密但無罪判決",
+      "summary_zh": "美國法院判華為盜取貿易機密，但無罪判決。",
+      "raw_title": "Huawei found guilty of stealing trade secrets but acquitted of racketeering",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "reasoning_zh": "官方法院判決確認盜密罪名且具體公司名單",
+      "source_count": 2,
+      "notified": false,
+      "is_sandbox": false,
+      "created_at": "2026-11-25T09:44:24+08:00",
+      "updated_at": "2026-11-25T09:44:24+08:00",
+      "evidence_tags": [
+        "🔁 2 家信源共振",
+        "📌 重要產業/政策動態"
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
+          "title": "Huawei found guilty of stealing trade secrets but acquitted of racketeering",
+          "authority": "tier1"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1041820/huawei-guilty-trade-secrets-trial",
+          "title": "Huawei found guilty of stealing trade secrets",
+          "authority": "tier1"
+        }
+      ]
+    },
+    {
+      "fingerprint": "de55099fa588cca4f5",
+      "kind": "major",
+      "domain": "金融市場",
+      "title_zh": "英國家庭預計面臨能源費暴漲",
+      "summary_zh": "英國氣價將於一月因新調控上限大幅上漲。",
+      "raw_title": "Households braced for soaring energy bills with new price cap to be announced",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "📌 重要產業/政策動態",
+        "🏛️ 一線權威外媒"
+      ],
+      "reasoning_zh": "官方法規調整已確認，影響民生與能源市場",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cm20qnq33e90o?at_medium=RSS&at_campaign=rss",
+          "title": "Households braced for soaring energy bills with new price cap to be announced",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 1,
+      "notified": false,
+      "created_at": "2026-11-25T05:05:15+00:00",
+      "updated_at": "2026-11-25T05:05:15+00:00"
+    },
+    {
+      "fingerprint": "5d313dc5246f423a4f",
+      "kind": "major",
+      "domain": "AI・科技巨頭",
+      "title_zh": "黃仁勳否認特朗普助其重返NVIDIA",
+      "summary_zh": "黃仁勳在內部會議中澄清未獲白宮協助重返職場。",
+      "raw_title": "Jensen Huang reportedly tells Nvidia staff it’s ‘not true’ Trump got him rehired",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振"
+      ],
+      "reasoning_zh": "多權威媒體引述CEO公開否認，具產業影響",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
+          "title": "Jensen Huang reportedly tells Nvidia staff it’s ‘not true’ Trump got him rehired",
+          "authority": "tier1"
+        },
+        {
+          "name": "CNBC Markets & World",
+          "url": "https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-employee-meeting.html",
+          "title": "Jensen Huang tells staff that Nvidia doesn't need a succession plan",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 2,
+      "notified": false,
+      "created_at": "2026-11-25T04:30:10+00:00",
+      "updated_at": "2026-11-25T04:30:10+00:00"
+    },
+    {
+      "id": 237,
+      "fingerprint": "d1bfc5bc84ab9e29ea",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "紐約禁止汽車訂閱與購後費用",
+      "summary_zh": "紐約市宣布禁止汽車訂閱服務及購車後附加費用。",
+      "raw_title": "New York Bans Subscription and Post-Purchase Fees on Cars",
+      "impact_level": 8,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "reasoning_zh": "僅提及政策禁止，無具體執行細節",
+      "source_count": 1,
+      "notified": false,
+      "is_sandbox": false,
+      "created_at": "2026-11-24T21:43:07+08:00",
+      "updated_at": "2026-11-24T21:43:07+08:00",
+      "evidence_tags": [
+        "📌 重要產業/政策動態",
+        "🔥 HN 494 pts"
+      ],
+      "sources": [
+        {
+          "name": "Hacker News Frontpage",
+          "url": "https://www.governor.ny.gov/news/money-your-pockets-governor-hochul-signs-bill-restricting-exploitative-vehicle-subscription",
+          "title": "New York Bans Subscription and Post-Purchase Fees on Cars",
+          "authority": "community_signal"
+        }
+      ]
+    },
+    {
+      "fingerprint": "ba37543cd41068eb53",
+      "kind": "major",
+      "domain": "半導體・晶片",
+      "title_zh": "黃仁勳辭職後放棄1.89億股票獎金，年薪降為1美元",
+      "summary_zh": "台積電旗下NVIDIA宣布黃仁勳辭職並放棄未行權股票，年薪調至1美元。",
+      "raw_title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+      "impact_level": 7,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振",
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "官方文件披露，具備產業影響力且事實明確",
+      "sources": [
+        {
+          "name": "CNBC Markets & World",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+          "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+          "authority": "tier1"
+        },
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/nvidia-cuts-jensen-huang-salary-to-1-dollar-forfeits-189m-equity/",
+          "title": "Jensen Huang To Take Laughable $1 Salary For FY2028 And Gives Up $189 Million In Stock As NVIDIA Discloses Sweeping SEC, DOJ, And Commerce Investigations",
+          "authority": "leak_aggregator"
+        }
+      ],
+      "source_count": 2,
+      "notified": false,
+      "created_at": "2026-12-10T05:37:03+00:00",
+      "updated_at": "2026-12-10T05:37:03+00:00"
+    },
+    {
+      "fingerprint": "5f6f235d1799545173",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "Apple 提起歐盟兩億美元反壟斷訴訟",
+      "summary_zh": "Apple 對歐盟兩億美元反壟斷罰款提出上訴，主張違反公平競爭原則。",
+      "raw_title": "Apple Fights $2 Billion EU Antitrust Fine Over Spotify Complaint",
+      "impact_level": 7,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "歐盟重大罰款已正式宣佈，具產業影響",
+      "sources": [
+        {
+          "name": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/09/apple-fights-eu-antitrust-fine-spotify/",
+          "title": "Apple Fights $2 Billion EU Antitrust Fine Over Spotify Complaint",
+          "authority": "insider_media"
+        }
+      ],
+      "source_count": 1,
+      "notified": false,
+      "created_at": "2026-12-09T14:59:51+00:00",
+      "updated_at": "2026-12-09T14:59:51+00:00"
+    },
+    {
+      "fingerprint": "382bfb3e5d90ec9e6f",
+      "kind": "major",
+      "domain": "金融市場",
+      "title_zh": "iPhone 價格上漲與 Pro 模型占比提升致營收成長17%",
+      "summary_zh": "儘管iPhone出貨量下降1%，第三季營收仍成長17%，主因為高價與Pro系列占比增加。",
+      "raw_title": "Apple Ships Fewer iPhones, but Revenue Jumps 17%",
+      "impact_level": 7,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "具體財報數據來自獨立研究機構，反映產業趨勢",
+      "sources": [
+        {
+          "name": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/08/apple-ships-fewer-iphones-but-revenue-jumps/",
+          "title": "Apple Ships Fewer iPhones, but Revenue Jumps 17%",
+          "authority": "insider_media"
+        }
+      ],
+      "source_count": 1,
+      "notified": false,
+      "created_at": "2026-12-08T16:49:18+00:00",
+      "updated_at": "2026-12-08T16:49:18+00:00"
+    },
+    {
+      "fingerprint": "982fec32b672072a2d",
+      "kind": "major",
+      "domain": "AI・科技巨頭",
+      "title_zh": "前蘋果環境主管接任勞倫·波爾·約斯氣候基金會CEO",
+      "summary_zh": "Lisa Jackson 將於四月接任勞倫·波爾·約斯氣候基金會總裁。",
+      "raw_title": "Former Apple executive named CEO of Laurene Powell Jobs’s climate foundation",
+      "impact_level": 7,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "經紐約時報引述，為具體人事任命，屬重大產業動態",
+      "sources": [
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/07/former-apple-executive-named-ceo-of-laurene-powell-jobss-climate-foundation/",
+          "title": "Former Apple executive named CEO of Laurene Powell Jobs’s climate foundation",
+          "authority": "insider_media"
+        }
+      ],
+      "source_count": 1,
+      "notified": false,
+      "created_at": "2026-12-08T05:06:33+00:00",
+      "updated_at": "2026-12-08T05:06:33+00:00"
+    },
+    {
+      "fingerprint": "a598778639c3188c70",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "烏克蘭將軍稱無談判必要，前線已穩定",
+      "summary_zh": "新任烏克蘭將軍表示戰線穩定，無與俄羅斯談判之必要。",
+      "raw_title": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
+      "impact_level": 7,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "📌 重要產業/政策動態",
+        "🏛️ 一線權威外媒"
+      ],
+      "reasoning_zh": "官方將軍公開聲明，具戰略政策意義",
+      "sources": [
+        {
+          "name": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
+          "title": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 1,
+      "notified": false,
+      "created_at": "2026-12-07T04:34:33+00:00",
+      "updated_at": "2026-12-07T04:34:33+00:00"
+    },
+    {
+      "fingerprint": "24b229244748e307cc",
+      "kind": "major",
+      "domain": "AI・科技巨頭",
+      "title_zh": "Google Antigravity達500萬週活用戶",
+      "summary_zh": "Google宣佈Antigravity服務週活用戶突破500萬，顯示AI代理技術普及。",
+      "raw_title": "Google Antigravity resets Gemini quota & upgrades remote agents, now has 5M users",
+      "impact_level": 7,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "官方公告具體數據，屬產品規模重大突破",
+      "sources": [
+        {
+          "name": "9to5Google",
+          "url": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/",
+          "title": "Google Antigravity resets Gemini quota & upgrades remote agents, now has 5M users",
+          "authority": "insider_media"
+        }
+      ],
+      "source_count": 1,
+      "notified": false,
+      "created_at": "2026-12-07T04:34:33+00:00",
+      "updated_at": "2026-12-07T04:34:33+00:00"
+    },
+    {
+      "fingerprint": "532931b5c74f19e53f",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "以軍總指揮要求在截止前組建新政府",
+      "summary_zh": "以軍總指揮艾森科特須在午夜前宣布新政府，可能請求延長時間。",
+      "raw_title": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
+      "impact_level": 7,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "📌 重要產業/政策動態",
+        "🏛️ 一線權威外媒"
+      ],
+      "reasoning_zh": "涉及以色列政局關鍵時刻，具重大政治影響",
+      "sources": [
+        {
+          "name": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
+          "title": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 1,
+      "notified": false,
+      "created_at": "2026-12-06T17:13:49+00:00",
+      "updated_at": "2026-12-06T17:13:49+00:00"
+    },
+    {
+      "fingerprint": "4db98ce471f67457e6",
+      "kind": "major",
+      "domain": "半導體・晶片",
+      "title_zh": "Nvidia被立法機構持續審查其國安角色",
+      "summary_zh": "黃仁勳證詞未滿足立法者，持續關注其國安影響。",
+      "raw_title": "Nvidia’s Future Is One of Unrelenting Scrutiny",
+      "impact_level": 7,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "📌 重要產業/政策動態",
+        "🏛️ 一線權威外媒"
+      ],
+      "reasoning_zh": "NYT報導黃仁勳證詞未獲通過，具產業影響",
+      "sources": [
+        {
+          "name": "NYT Technology",
+          "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html",
+          "title": "Nvidia’s Future Is One of Unrelenting Scrutiny",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 1,
+      "notified": false,
+      "created_at": "2026-12-06T08:06:48+00:00",
+      "updated_at": "2026-12-06T08:06:48+00:00"
+    },
+    {
+      "fingerprint": "107e4d3b088ef8adfd",
+      "kind": "major",
+      "domain": "AI・科技巨頭",
+      "title_zh": "Google 說Gemini 4 Neon使用量達歷史新高",
+      "summary_zh": "Google 董事長潘奇表示Gemini 4 Neon使用量達歷史最高點。",
+      "raw_title": "Gemini 4 Neon pushes usage to ‘all time highs,’ Sundar Pichai says",
+      "impact_level": 7,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "官方高管明確宣佈使用量達歷史新高，屬真實產品表現",
+      "sources": [
+        {
+          "name": "9to5Google",
+          "url": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/",
+          "title": "Gemini 4 Neon pushes usage to ‘all time highs,’ Sundar Pichai says",
+          "authority": "insider_media"
+        }
+      ],
+      "source_count": 1,
+      "notified": false,
+      "created_at": "2026-12-05T18:35:54+00:00",
+      "updated_at": "2026-12-05T18:35:54+00:00"
+    },
+    {
+      "fingerprint": "444792843679cf23ca",
+      "kind": "major",
+      "domain": "半導體・晶片",
+      "title_zh": "台積電在亞利桑那啟動第五座晶片廠",
+      "summary_zh": "台積電於亞利桑那啟動第五座晶片製造廠，特朗普與多位科技領袖共同出席。",
+      "raw_title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "impact_level": 7,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振",
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "台積電正式啟動新廠，具產業級影響",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+          "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+          "authority": "tier1"
+        },
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/04/tim-cook-touts-apples-us-chip-production-as-tsmc-breaks-ground-on-arizona-expansion/",
+          "title": "Tim Cook touts Apple’s US chip production as TSMC breaks ground on Arizona expansion",
+          "authority": "insider_media"
+        }
+      ],
+      "source_count": 2,
+      "notified": false,
+      "created_at": "2026-12-05T01:21:54+00:00",
+      "updated_at": "2026-12-05T01:21:54+00:00"
+    },
+    {
+      "fingerprint": "fa0b73973f33cc6adf",
+      "kind": "major",
+      "domain": "AI・科技巨頭",
+      "title_zh": "黃仁勳遭美國國會嚴厲質詢 議程聚焦AI晶片與國安",
+      "summary_zh": "黃仁勳在國會聽證會上被多數參議員質疑AI晶片出口與國安風險。",
+      "raw_title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+      "impact_level": 7,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振",
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "國會正式聽證且公開直播，涉及關鍵政策議題",
+      "sources": [
+        {
+          "name": "CNBC Tech",
+          "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
+          "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+          "authority": "tier1"
+        },
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/big-tech/us-senators-grill-jensen-huang-on-chip-smuggling-during-brutal-hearing-your-only-priority-is-nvidias-profits-and-u-s-national-security-be-damned",
+          "title": "US senators grill Jensen Huang on chip smuggling during brutal hearing",
+          "authority": "specialist_media"
+        }
+      ],
+      "source_count": 2,
+      "notified": false,
+      "created_at": "2026-12-04T18:39:10+00:00",
+      "updated_at": "2026-12-04T18:39:10+00:00"
+    },
+    {
+      "fingerprint": "d84025f9330e009863",
+      "kind": "major",
+      "domain": "AI・科技巨頭",
+      "title_zh": "Apple 宣布《晨間秀》第五季於2027年3月31日開播",
+      "summary_zh": "Apple 宣布《晨間秀》第五季將於2027年3月31日於 Apple TV 首播。",
+      "raw_title": "Apple Announces 'The Morning Show' Season 5 Release Date",
+      "impact_level": 7,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "🔁 2 家信源共振",
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "官方公告節目檔期，屬具體且可驗證的內容",
+      "sources": [
+        {
+          "name": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/03/apple-tv-the-morning-show-season-5-release-date/",
+          "title": "Apple Announces 'The Morning Show' Season 5 Release Date",
+          "authority": "insider_media"
+        },
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/03/apple-announces-the-morning-show-season-5-release-date/",
+          "title": "Apple announces The Morning Show season 5 release date",
+          "authority": "insider_media"
+        }
+      ],
+      "source_count": 2,
+      "notified": false,
+      "created_at": "2026-12-03T18:53:14+00:00",
+      "updated_at": "2026-12-03T18:53:14+00:00"
+    },
+    {
+      "fingerprint": "f005ffefc5913f4df4",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "西班牙極右翼黨團加入聯盟，桑切斯辭去黨魁",
+      "summary_zh": "Vox在選舉中獲勝，助桑切斯辭去社會黨領導職務。",
+      "raw_title": "Spain’s Far Right Weighs Joining Coalition as Sánchez Quits as Socialist Chief",
+      "impact_level": 7,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "📌 重要產業/政策動態",
+        "🏛️ 一線權威外媒"
+      ],
+      "reasoning_zh": "具體政治變動，已發生且影響政局",
+      "sources": [
+        {
+          "name": "NYT World",
+          "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
+          "title": "Spain’s Far Right Weighs Joining Coalition as Sánchez Quits as Socialist Chief",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 1,
+      "notified": false,
+      "created_at": "2026-11-30T12:51:13+00:00",
+      "updated_at": "2026-11-30T12:51:13+00:00"
+    },
+    {
+      "fingerprint": "70219d0eb7fffb03aa",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "智利調查局對蘋果強制開放第三方應用商店",
+      "summary_zh": "智利競爭監管機構對蘋果提出訴訟，要求開放第三方應用商店並處以超8000萬美元罰款。",
+      "raw_title": "Apple Could Be Forced to Allow Rival App Stores in Yet Another Country",
+      "impact_level": 7,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "已確認智利政府正式起訴蘋果，具產業政策影響",
+      "sources": [
+        {
+          "name": "MacRumors",
+          "url": "https://www.macrumors.com/2026/11/30/apple-could-allow-rival-app-stores-in-chile/",
+          "title": "Apple Could Be Forced to Allow Rival App Stores in Yet Another Country",
+          "authority": "insider_media"
+        }
+      ],
+      "source_count": 1,
+      "notified": false,
+      "created_at": "2026-11-30T12:51:13+00:00",
+      "updated_at": "2026-11-30T12:51:13+00:00"
+    },
+    {
+      "fingerprint": "9f5f3e810b053c8046",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "以方領導人會談試圖彌合重大分歧",
+      "summary_zh": "內塔尼亞胡與艾森科特會面，提出組建統一政府。",
+      "raw_title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
+      "impact_level": 7,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "📌 重要產業/政策動態",
+        "🏛️ 一線權威外媒"
+      ],
+      "reasoning_zh": "具體政治談判進展，影響以國政局",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+          "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
+          "authority": "tier1"
+        }
+      ],
+      "source_count": 1,
+      "notified": false,
+      "created_at": "2026-11-29T12:54:23+00:00",
+      "updated_at": "2026-11-29T12:54:23+00:00"
+    },
+    {
+      "fingerprint": "1a5921378f003b075c",
+      "kind": "major",
+      "domain": "Apple・供應鏈",
+      "title_zh": "Apple 領先中國雙十一手機銷售",
+      "summary_zh": "Counterpoint研究指出，Apple在雙十一期間中國市場銷售表現領先。",
+      "raw_title": "Apple claims six of China’s 10 bestselling smartphones during Singles’ Day",
+      "impact_level": 7,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "具體銷售數據來自第三方研究機構，反映市場實際表現",
+      "sources": [
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/11/27/apple-claims-six-of-chinas-10-bestselling-smartphones-during-singles-day/",
+          "title": "Apple claims six of China’s 10 bestselling smartphones during Singles’ Day",
+          "authority": "insider_media"
+        }
+      ],
+      "source_count": 1,
+      "notified": false,
+      "created_at": "2026-11-28T09:43:30+00:00",
+      "updated_at": "2026-11-28T09:43:30+00:00"
+    },
+    {
+      "fingerprint": "00fb98fc941d705b06",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "智利對 Apple 提起反壟斷訴訟",
+      "summary_zh": "智利競爭當局指控Apple濫用iOS生態壟斷地位。",
+      "raw_title": "Apple faces potential $80 million fine and App Store overhaul in Chile [U: Apple responds]",
+      "impact_level": 7,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "涉及國際競爭法與平台經濟重大爭議，具產業影響",
+      "sources": [
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/11/27/apple-faces-potential-80-million-fine-and-app-store-overhaul-in-chile/",
+          "title": "Apple faces potential $80 million fine and App Store overhaul in Chile [U: Apple responds]",
+          "authority": "insider_media"
+        }
+      ],
+      "source_count": 1,
+      "notified": false,
+      "created_at": "2026-11-28T09:43:30+00:00",
+      "updated_at": "2026-11-28T09:43:30+00:00"
+    },
+    {
+      "fingerprint": "8108aeb28d3d6c363a",
+      "kind": "major",
+      "domain": "國際政經",
+      "title_zh": "Apple TV 剧集《Carême》獲國際艾美獎最佳劇集",
+      "summary_zh": "Apple 首部法語劇集《Carême》獲國際艾美獎，為公司第二座該獎項。",
+      "raw_title": "Apple TV's 'Carême' Wins International Emmy for Best Drama",
+      "impact_level": 7,
+      "credibility_pct": 0,
+      "rumor_tier": "",
+      "upgraded": false,
+      "evidence_tags": [
+        "📌 重要產業/政策動態"
+      ],
+      "reasoning_zh": "官方獲獎紀錄，具產業影響力",
+      "sources": [
+        {
+          "name": "MacRumors",
+          "url": "https://www.macrumors.com/2026/11/27/careme-wins-emmy/",
+          "title": "Apple TV's 'Carême' Wins International Emmy for Best Drama",
+          "authority": "insider_media"
+        }
+      ],
+      "source_count": 1,
+      "notified": false,
+      "created_at": "2026-11-28T01:41:03+00:00",
+      "updated_at": "2026-11-28T01:41:03+00:00"
+    }
+  ],
+  "rumors": {
+    "likely": [
+      {
+        "fingerprint": "07cc01a13d4e9407ed",
+        "kind": "rumor",
+        "domain": "半導體・晶片",
+        "title_zh": "Intel 高端 Core Ultra 9 4950K 被測試顯示 28 核配置",
+        "summary_zh": "Intel Nova Lake-S 处理器 Core Ultra 9 4950K 在 Geekbench 被測試，顯示 8+20 核與 3.4GHz 基準時脈。",
+        "raw_title": "Intel Core Ultra 9 4950K With 28 Cores Spotted At Geekbench Paired With An MSI Z990 Motherboard",
+        "impact_level": 0,
+        "credibility_pct": 95,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "📄 官方殘留/認證/跑分硬證據",
+          "🔍 含具體規格/時程細節"
+        ],
+        "reasoning_zh": "Geekbench 跑分數據為硬證據，但未經官方確認",
+        "sources": [
+          {
+            "name": "Wccftech",
+            "url": "https://wccftech.com/intel-core-ultra-9-4950k-with-28-cores-spotted-at-geekbench/",
+            "title": "Intel Core Ultra 9 4950K With 28 Cores Spotted At Geekbench Paired With An MSI Z990 Motherboard",
+            "authority": "leak_aggregator"
+          },
+          {
+            "name": "Tom's Hardware",
+            "url": "https://www.tomshardware.com/pc-components/cpus/intel-core-ultra-9-4950k-shows-off-its-large-npu-in-geekbench-ai-leak-28-core-nova-lake-cpu-surfaces-in-benchmark-rankings-ahead-of-release",
+            "title": "Intel Core Ultra 9 4950K shows off its large NPU in Geekbench AI leak",
+            "authority": "specialist_media"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-12-08T16:49:18+00:00",
+        "updated_at": "2026-12-08T16:49:18+00:00"
+      },
+      {
+        "fingerprint": "e1ffb3d3f7d757ca9a",
+        "kind": "rumor",
+        "domain": "半導體・晶片",
+        "title_zh": "黃仁勳否認向愛人洩密涉中國芯片走私",
+        "summary_zh": "黃仁勳在國會聽證中否認向愛人提供機密，稱不知其為間諜。",
+        "raw_title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
+        "impact_level": 0,
+        "credibility_pct": 95,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 3 方獨立消息印證",
+          "🏛️ 權威外媒獨家引述",
+          "🔍 含具體規格/時程細節"
+        ],
+        "reasoning_zh": "外媒報導黃仁勳否認涉間諜，具一線調查依據",
+        "sources": [
+          {
+            "name": "Ars Technica",
+            "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
+            "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
+            "authority": "tier1"
+          },
+          {
+            "name": "CNBC Markets & World",
+            "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+            "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+            "authority": "tier1"
+          },
+          {
+            "name": "Tom's Hardware",
+            "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-says-he-didnt-know-alice-huang-was-a-spy-denies-involvement-in-chip-smuggling-nvidia-chief-releases-5-page-statement-for-private-session-with-house-select-committee-on-china",
+            "title": "Jensen Huang says he didn’t know Alice Huang was a spy, denies involvement in chip smuggling",
+            "authority": "specialist_media"
+          }
+        ],
+        "source_count": 3,
+        "notified": false,
+        "created_at": "2026-12-01T21:56:50+00:00",
+        "updated_at": "2026-12-01T21:56:50+00:00"
+      },
+      {
+        "fingerprint": "2bbf16fcd8d0278b3d",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "馬斯克稱Anthropic破解2048位RSA加密 但論文標題證實非也",
+        "summary_zh": "馬斯克聲稱Anthropic破解RSA加密，但洩露論文標題顯示無此突破。",
+        "raw_title": "Elon Musk Said He ‘Heard’ Anthropic Cracked 2048-Bit RSA Encryption, But The Upcoming Paper’s Leaked Title Suggests Otherwise",
+        "impact_level": 0,
+        "credibility_pct": 95,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "📄 官方殘留/認證/跑分硬證據",
+          "🔍 含具體規格/時程細節"
+        ],
+        "reasoning_zh": "論文標題洩漏證實無實際破解行為",
+        "sources": [
+          {
+            "name": "Wccftech",
+            "url": "https://wccftech.com/elon-musk-said-he-heard-anthropic-cracked-2048-bit-rsa-encryption-but-the-upcoming-papers-leaked-title-suggests-otherwise/",
+            "title": "Elon Musk Said He ‘Heard’ Anthropic Cracked 2048-Bit RSA Encryption, But The Upcoming Paper’s Leaked Title Suggests Otherwise",
+            "authority": "leak_aggregator"
+          },
+          {
+            "name": "Hacker News Frontpage",
+            "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+            "title": "Cryptanalytic result from Anthropic: paper title leaked",
+            "authority": "community_signal"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-12-01T03:30:32+00:00",
+        "updated_at": "2026-12-01T03:30:32+00:00"
+      },
+      {
+        "fingerprint": "da5f6eb7223963ff20",
+        "kind": "rumor",
+        "domain": "半導體・晶片",
+        "title_zh": "Nvidia股價因黃仁勳回任受壓，公司披露新風險",
+        "summary_zh": "Nvidia股價下跌，因美國國會加強對黃仁勳的審查，公司延遲發布財務報告。",
+        "raw_title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
+        "impact_level": 0,
+        "credibility_pct": 94,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "🏛️ 權威外媒獨家引述",
+          "🔍 含具體規格/時程細節"
+        ],
+        "reasoning_zh": "國會審查與財務報告延遲為已知事實，但黃仁勳回任未證實",
+        "sources": [
+          {
+            "name": "NYT Technology",
+            "url": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
+            "title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
+            "authority": "tier1"
+          },
+          {
+            "name": "CNBC Markets & World",
+            "url": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html",
+            "title": "Nvidia stock erases gains sparked by Jensen Huang’s surprise return",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-12-11T10:57:47+00:00",
+        "updated_at": "2026-12-11T10:57:47+00:00"
+      },
+      {
+        "fingerprint": "b21df220c60b0de986",
+        "kind": "rumor",
+        "domain": "遊戲・娛樂爆料",
+        "title_zh": "GTA VI獲TGA 2026八項大獎 負面評價僅落於《塞尔达》重製版",
+        "summary_zh": "GTA VI獲TGA 2026八項獎項，僅在最佳藝術方向輸給《塞尔达》重製版。",
+        "raw_title": "Grand Theft Auto VI Wins 8 of 9 Nominations at The Game Awards 2026, Including GOTY, and Is Now the Most-Awarded Game in TGA History",
+        "impact_level": 0,
+        "credibility_pct": 94,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "🏛️ 權威外媒獨家引述",
+          "🔍 含具體規格/時程細節"
+        ],
+        "reasoning_zh": "TGA 2026獎項結果已公開，屬正式宣佈，但標題中「預測」與「已獲」屬過度推論",
+        "sources": [
+          {
+            "name": "Wccftech",
+            "url": "https://wccftech.com/grand-theft-auto-vi-wins-goty-tga-2026-most-awarded-game/",
+            "title": "Grand Theft Auto VI Wins 8 of 9 Nominations at The Game Awards 2026, Including GOTY, and Is Now the Most-Awarded Game in TGA History",
+            "authority": "leak_aggregator"
+          },
+          {
+            "name": "Insider Gaming",
+            "url": "https://insider-gaming.com/game-of-the-year-game-awards-revealed/",
+            "title": "Grand Theft Auto 6 Wins Game of the Year at The Game Awards",
+            "authority": "insider_media"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-12-11T10:57:47+00:00",
+        "updated_at": "2026-12-11T10:57:47+00:00"
+      },
+      {
+        "fingerprint": "c194235d1274377951",
+        "kind": "rumor",
+        "domain": "半導體・晶片",
+        "title_zh": "黃仁勳透露NVIDIA將改革晶片銷售模式應對走私疑慮",
+        "summary_zh": "黃仁勳在面臨國會質詢前說明新安全措施，涉及未公開的機密事項。",
+        "raw_title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+        "impact_level": 0,
+        "credibility_pct": 94,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 3 方獨立消息印證",
+          "🏛️ 權威外媒獨家引述"
+        ],
+        "reasoning_zh": "外媒報導黃仁勳談及安全措施，但未證實具體行動或細節",
+        "sources": [
+          {
+            "name": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+            "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+            "authority": "tier1"
+          },
+          {
+            "name": "CNBC Markets & World",
+            "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+            "title": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
+            "authority": "tier1"
+          },
+          {
+            "name": "NYT Technology",
+            "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
+            "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 3,
+        "notified": false,
+        "created_at": "2026-12-10T21:20:10+00:00",
+        "updated_at": "2026-12-10T21:20:10+00:00"
+      },
+      {
+        "fingerprint": "b05b9b566b18ba9ad7",
+        "kind": "rumor",
+        "domain": "半導體・晶片",
+        "title_zh": "美國檢方指Megaspeed涉嫌走私Nvidia晶片",
+        "summary_zh": "美國司法部指控Megaspeed與Nvidia間存在繞過出口管制的共謀行為。",
+        "raw_title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+        "impact_level": 0,
+        "credibility_pct": 94,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "🏛️ 權威外媒獨家引述",
+          "🔍 含具體規格/時程細節"
+        ],
+        "reasoning_zh": "司法部發出起訴書，屬未證實但具實證的供應鏈風聲",
+        "sources": [
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+            "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+            "authority": "tier1"
+          },
+          {
+            "name": "Tom's Hardware",
+            "url": "https://www.tomshardware.com/tech-industry/big-tech/chinese-electronics-ceo-indicted-over-claims-he-worked-with-megaspeed-to-finance-nvidia-chip-smuggling-unsealed-indictment-the-first-to-directly-allege-megaspeed-involved-in-export-control-dodging",
+            "title": "Chinese electronics CEO indicted over claims he worked with Megaspeed to finance Nvidia chip smuggling",
+            "authority": "specialist_media"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-12-09T02:16:04+00:00",
+        "updated_at": "2026-12-09T02:16:04+00:00"
+      },
+      {
+        "fingerprint": "c287811342e75a45ff",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "OpenAI與Anthropic發現網路加密弱點",
+        "summary_zh": "OpenAI與Anthropic聲稱發現現有加密系統數學弱點，已向美國政府披露。",
+        "raw_title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+        "impact_level": 0,
+        "credibility_pct": 94,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 3 方獨立消息印證",
+          "🏛️ 權威外媒獨家引述"
+        ],
+        "reasoning_zh": "一線外媒與HN高熱度，但未證實為已公開漏洞",
+        "sources": [
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+            "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+            "authority": "tier1"
+          },
+          {
+            "name": "Hacker News Frontpage",
+            "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+            "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+            "authority": "community_signal"
+          },
+          {
+            "name": "TechMeme",
+            "url": "https://www.techmeme.com/261205/p12#a261205p12",
+            "title": "Anthropic and OpenAI confirm their researchers found \"weaknesses in some of the cryptography that protects the internet\", but the findings don't affect NIST PQC (Anthropic)",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 3,
+        "notified": false,
+        "created_at": "2026-12-06T00:32:50+00:00",
+        "updated_at": "2026-12-06T00:32:50+00:00"
+      },
+      {
+        "fingerprint": "caf87e86dbd5853acf",
+        "kind": "rumor",
+        "domain": "半導體・晶片",
+        "title_zh": "美國委員會質疑台積電黃仁勳國安風險",
+        "summary_zh": "美國國會要求英偉達執行長黃仁勳說明晶片出口管制與國安問題。",
+        "raw_title": "Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang",
+        "impact_level": 0,
+        "credibility_pct": 94,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 3 方獨立消息印證",
+          "🏛️ 權威外媒獨家引述"
+        ],
+        "reasoning_zh": "國會聽證會提及國安疑慮，但未證實與中國企業或黃仁勳個人直接關聯",
+        "sources": [
+          {
+            "name": "NYT Technology",
+            "url": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html",
+            "title": "Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang",
+            "authority": "tier1"
+          },
+          {
+            "name": "CNBC Tech",
+            "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+            "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+            "authority": "tier1"
+          },
+          {
+            "name": "Tom's Hardware",
+            "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang",
+            "title": "Jensen Huang accused of ‘willful blindness’ over testimony given in committee hearings, admitted chips were diverted to China",
+            "authority": "specialist_media"
+          }
+        ],
+        "source_count": 3,
+        "notified": false,
+        "created_at": "2026-12-02T17:15:11+00:00",
+        "updated_at": "2026-12-02T17:15:11+00:00"
+      },
+      {
+        "fingerprint": "cc10dd47653bb5b7b1",
+        "kind": "rumor",
+        "domain": "半導體・晶片",
+        "title_zh": "黃仁勳否認向愛人洩密涉中國芯片走私",
+        "summary_zh": "黃仁勳重申未向愛人洩密，稱不知其為間諜。",
+        "raw_title": "Nvidia’s Jensen Huang Tells Congress He Doesn’t Think He Revealed Secrets During Affair",
+        "impact_level": 0,
+        "credibility_pct": 94,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "🏛️ 權威外媒獨家引述",
+          "🔍 含具體規格/時程細節"
+        ],
+        "reasoning_zh": "與第0筆內容重複，屬未證實爆料",
+        "sources": [
+          {
+            "name": "NYT Technology",
+            "url": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
+            "title": "Nvidia’s Jensen Huang Tells Congress He Doesn’t Think He Revealed Secrets During Affair",
+            "authority": "tier1"
+          },
+          {
+            "name": "BBC World",
+            "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+            "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-12-01T21:56:50+00:00",
+        "updated_at": "2026-12-01T21:56:50+00:00"
+      },
+      {
+        "fingerprint": "e8d182be2a7157191e",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "Nvidia 被壓迫釋出川普演講內容 面對國會質詢",
+        "summary_zh": "黃仁勳將在國會閉門質詢中接受問政，但無證據顯示已釋出川普演講內容。",
+        "raw_title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+        "impact_level": 0,
+        "credibility_pct": 94,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 3 方獨立消息印證",
+          "🏛️ 權威外媒獨家引述"
+        ],
+        "reasoning_zh": "外媒報導黃仁勳將被質詢，但未證實川普轉錄內容已釋出",
+        "sources": [
+          {
+            "name": "Ars Technica",
+            "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+            "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+            "authority": "tier1"
+          },
+          {
+            "name": "CNBC Tech",
+            "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+            "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+            "authority": "tier1"
+          },
+          {
+            "name": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+            "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 3,
+        "notified": false,
+        "created_at": "2026-12-01T03:30:32+00:00",
+        "updated_at": "2026-12-01T03:30:32+00:00"
+      },
+      {
+        "fingerprint": "a1bf69f4cdd7a87aee",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "Google擴大簡訊驗證以減少帳戶中止",
+        "summary_zh": "Google宣布擴大簡訊驗證範圍，針對自動中止帳戶的問題提供解決方案。",
+        "raw_title": "Google ‘significantly expanding’ SMS verification to reduce Google Account suspensions",
+        "impact_level": 0,
+        "credibility_pct": 94,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "🏛️ 權威外媒獨家引述",
+          "🔍 含具體規格/時程細節"
+        ],
+        "reasoning_zh": "9to5Google為一線外媒，報導具體擴張計畫與背景事件",
+        "sources": [
+          {
+            "name": "9to5Google",
+            "url": "https://9to5google.com/2026/11/29/google-account-suspensions-sms/",
+            "title": "Google ‘significantly expanding’ SMS verification to reduce Google Account suspensions",
+            "authority": "insider_media"
+          },
+          {
+            "name": "TechMeme",
+            "url": "https://www.techmeme.com/261130/p10#a261130p10",
+            "title": "Google says it is \"significantly expanding\" SMS verification from December 1 to let users directly resolve automated account suspensions, after a viral incident (Abner Li/9to5Google)",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-11-30T12:51:13+00:00",
+        "updated_at": "2026-11-30T12:51:13+00:00"
+      },
+      {
+        "fingerprint": "7ad2375de3b036c9b6",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "OpenAI 訴 Apple 被盜商密",
+        "summary_zh": "OpenAI 指控 Apple 員工帶走機密並威脅供應商，雙方法律戰持續。",
+        "raw_title": "OpenAI countersues Apple for stealing trade secrets",
+        "impact_level": 0,
+        "credibility_pct": 94,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "🏛️ 權威外媒獨家引述",
+          "🔍 含具體規格/時程細節"
+        ],
+        "reasoning_zh": "Financial Times 报导具一線外媒證據，內容具體可驗證",
+        "sources": [
+          {
+            "name": "CNBC Markets & World",
+            "url": "https://www.cnbc.com/2026/11/27/openai-countersues-apple-for-stealing-trade-secrets-ft-reports.html",
+            "title": "OpenAI countersues Apple for stealing trade secrets",
+            "authority": "tier1"
+          },
+          {
+            "name": "TechMeme",
+            "url": "https://www.techmeme.com/261127/p12#a261127p12",
+            "title": "OpenAI countersues Apple for allegedly stealing trade secrets via a staffer who returned to Apple and \"coercing and threatening\" suppliers that work with both (Financial Times)",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-11-28T01:41:03+00:00",
+        "updated_at": "2026-11-28T01:41:03+00:00"
+      },
+      {
+        "fingerprint": "ee0d71cc84ecbbaf55",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "OpenAI修正GPT-6.2計費錯誤致使用上限提前",
+        "summary_zh": "OpenAI承認GPT-6.2模型計費錯誤，用戶將更快觸發使用上限。",
+        "raw_title": "OpenAI says it corrected a GPT-6.2 Astra and Sol launch billing mistake that had incorrectly discounted usage; Astra users will now hit their limits 40% faster (Graham Barlow/TechRadar)",
+        "impact_level": 0,
+        "credibility_pct": 94,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "🏛️ 權威外媒獨家引述",
+          "🔍 含具體規格/時程細節"
+        ],
+        "reasoning_zh": "官方公告修正計費邏輯，具可驗證性",
+        "sources": [
+          {
+            "name": "TechMeme",
+            "url": "https://www.techmeme.com/261126/p16#a261126p16",
+            "title": "OpenAI says it corrected a GPT-6.2 Astra and Sol launch billing mistake that had incorrectly discounted usage; Astra users will now hit their limits 40% faster (Graham Barlow/TechRadar)",
+            "authority": "tier1"
+          },
+          {
+            "name": "Hacker News Frontpage",
+            "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
+            "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
+            "authority": "community_signal"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-11-26T15:44:08+00:00",
+        "updated_at": "2026-11-26T15:44:08+00:00"
+      },
+      {
+        "fingerprint": "88b5a08d14d4011b7f",
+        "kind": "rumor",
+        "domain": "國際政經",
+        "title_zh": "Pentagon 調整歐洲軍力 若美政府停擺將撤軍",
+        "summary_zh": "特朗普聲稱若國會未達協議將停止烏克蘭援助並撤出海外部隊。",
+        "raw_title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+        "impact_level": 0,
+        "credibility_pct": 86,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "🏛️ 權威外媒獨家引述"
+        ],
+        "reasoning_zh": "特朗普言論未證實為政府決策，屬政策風聲",
+        "sources": [
+          {
+            "name": "BBC World",
+            "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+            "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+            "authority": "tier1"
+          },
+          {
+            "name": "CNBC Markets & World",
+            "url": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
+            "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-12-08T16:49:18+00:00",
+        "updated_at": "2026-12-08T16:49:18+00:00"
+      },
+      {
+        "fingerprint": "b89f86a5d596f7134c",
+        "kind": "rumor",
+        "domain": "Apple・供應鏈",
+        "title_zh": "傳 Apple 2027 年將推出 iPhone 18e 與新 MacBook 系列",
+        "summary_zh": "Bloomberg 報導 Apple 計畫在 2027 年推出多款新產品，但尚未正式宣布。",
+        "raw_title": "Apple's First New Products of 2027 Rumored",
+        "impact_level": 0,
+        "credibility_pct": 86,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "🏛️ 權威外媒獨家引述"
+        ],
+        "reasoning_zh": "Bloomberg 報導內部討論，未確認產品正式發表",
+        "sources": [
+          {
+            "name": "MacRumors",
+            "url": "https://www.macrumors.com/2026/12/07/apples-first-new-products-of-2027-rumored/",
+            "title": "Apple's First New Products of 2027 Rumored",
+            "authority": "insider_media"
+          },
+          {
+            "name": "9to5Mac",
+            "url": "https://9to5mac.com/2026/12/07/new-apple-products-launching-early-next-year/",
+            "title": "Apple to launch eight new products in the first half of 2027, report says",
+            "authority": "insider_media"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-12-07T16:11:00+00:00",
+        "updated_at": "2026-12-07T16:11:00+00:00"
+      },
+      {
+        "fingerprint": "56d2e0129cdc911169",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "黃仁勳遭國會質詢或預示科技巨頭未來風向",
+        "summary_zh": "黃仁勳被國會質詢，暗示科技企業將面臨民主黨控局後的政策變革。",
+        "raw_title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+        "impact_level": 0,
+        "credibility_pct": 86,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "🏛️ 權威外媒獨家引述"
+        ],
+        "reasoning_zh": "國會質詢事件被一線外媒報導，但未證實為正式宣佈或政策變革",
+        "sources": [
+          {
+            "name": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+            "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+            "authority": "tier1"
+          },
+          {
+            "name": "Ars Technica",
+            "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+            "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-12-06T17:13:49+00:00",
+        "updated_at": "2026-12-06T17:13:49+00:00"
+      },
+      {
+        "fingerprint": "a0dd96d4205d0596fb",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "黃仁勳證詞稱記不住Megaspeed細節",
+        "summary_zh": "黃仁勳在聽證會上多次表示不記得Megaspeed相關細節，內容未經官方確認。",
+        "raw_title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+        "impact_level": 0,
+        "credibility_pct": 86,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "🏛️ 權威外媒獨家引述"
+        ],
+        "reasoning_zh": "聽證會轉錄內容顯示黃仁勳多次忘記細節，屬未官宣之產品風聲",
+        "sources": [
+          {
+            "name": "CNBC Markets & World",
+            "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+            "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+            "authority": "tier1"
+          },
+          {
+            "name": "CNBC Tech",
+            "url": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html",
+            "title": "Huang transcript shows Nvidia CEO unaware of key company details, unsure why Megaspeed was blacklisted",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-12-05T18:35:54+00:00",
+        "updated_at": "2026-12-05T18:35:54+00:00"
+      },
+      {
+        "fingerprint": "3ce49994ad2be8c981",
+        "kind": "rumor",
+        "domain": "半導體・晶片",
+        "title_zh": "參議員指黃仁勳與中國關係過於親近",
+        "summary_zh": "美國參議員凱文·克雷默指稱黃仁勳低估與中國業務風險。",
+        "raw_title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
+        "impact_level": 0,
+        "credibility_pct": 86,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "🏛️ 權威外媒獨家引述"
+        ],
+        "reasoning_zh": "參議員言論未證實黃仁勳實際行為或政策",
+        "sources": [
+          {
+            "name": "CNBC Tech",
+            "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+            "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
+            "authority": "tier1"
+          },
+          {
+            "name": "BBC World",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+            "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-12-04T18:39:10+00:00",
+        "updated_at": "2026-12-04T18:39:10+00:00"
+      },
+      {
+        "fingerprint": "ed3b5ffe0ccfec242f",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "黃仁勳將在國會作證，AI貿易關鍵時刻",
+        "summary_zh": "Nvidia CEO黃仁勳將在國會作證，其說法將影響AI產業發展。",
+        "raw_title": "What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead",
+        "impact_level": 0,
+        "credibility_pct": 86,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "🏛️ 權威外媒獨家引述"
+        ],
+        "reasoning_zh": "國會作證屬已知議程，未證實具顛覆性內容。",
+        "sources": [
+          {
+            "name": "CNBC Markets & World",
+            "url": "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html",
+            "title": "What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead",
+            "authority": "tier1"
+          },
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+            "title": "Jensen Huang scheduled to testify before Congress this week",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-11-30T02:45:02+00:00",
+        "updated_at": "2026-11-30T02:45:02+00:00"
+      },
+      {
+        "fingerprint": "7404b319d21598f8e2",
+        "kind": "rumor",
+        "domain": "國際政經",
+        "title_zh": "SpaceX 否認伊朗使用星鏈對抗美軍",
+        "summary_zh": "SpaceX 否認《華盛頓郵報》報導伊朗使用星鏈， Pentagon 僅否認部分內容。",
+        "raw_title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+        "impact_level": 0,
+        "credibility_pct": 86,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "🏛️ 權威外媒獨家引述"
+        ],
+        "reasoning_zh": "外媒報導未證實，SpaceX與Pentagon僅部分否認，屬未官宣風聲",
+        "sources": [
+          {
+            "name": "CNBC Tech",
+            "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+            "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+            "authority": "tier1"
+          },
+          {
+            "name": "TechMeme",
+            "url": "https://www.techmeme.com/261129/p14#a261129p14",
+            "title": "SpaceX denies a WaPo report that Iran used Starlink against US forces; the Pentagon disputes one element but does not address whether Iran used the service (Luke Fountain/CNBC)",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-11-29T21:07:47+00:00",
+        "updated_at": "2026-11-29T21:07:47+00:00"
+      },
+      {
+        "fingerprint": "2d52e6cd5586448939",
+        "kind": "rumor",
+        "domain": "半導體・晶片",
+        "title_zh": "伊朗利用馬斯克星鏈攻擊美軍部隊",
+        "summary_zh": "《華盛頓郵報》稱伊朗使用星鏈協助攻擊美軍，馬斯克後限制銷售。",
+        "raw_title": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
+        "impact_level": 0,
+        "credibility_pct": 86,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "🏛️ 權威外媒獨家引述"
+        ],
+        "reasoning_zh": "媒體引述來源但未證實具體攻擊行為，屬風聲",
+        "sources": [
+          {
+            "name": "CNBC Markets & World",
+            "url": "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html",
+            "title": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
+            "authority": "tier1"
+          },
+          {
+            "name": "TechMeme",
+            "url": "https://www.techmeme.com/261128/p10#a261128p10",
+            "title": "Sources: Iran used Starlink to help wage attacks on US forces early in the war; SpaceX later imposed new restrictions and paused its Indirect Reselling Program (Washington Post)",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-11-29T03:47:18+00:00",
+        "updated_at": "2026-11-29T03:47:18+00:00"
+      },
+      {
+        "fingerprint": "fa09d9c8092a884fc2",
+        "kind": "rumor",
+        "domain": "科學・能源",
+        "title_zh": "AI輔助證明黎曼猜想或具備突破性",
+        "summary_zh": "新AI證明被視為穩固，但其實際意義仍不明確。",
+        "raw_title": "What's going on with the Riemann hypothesis?",
+        "impact_level": 0,
+        "credibility_pct": 86,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "🏛️ 權威外媒獨家引述"
+        ],
+        "reasoning_zh": "AI證明黎曼猜想未官宣，屬科學界風聲",
+        "sources": [
+          {
+            "name": "Ars Technica",
+            "url": "https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/",
+            "title": "What's going on with the Riemann hypothesis?",
+            "authority": "tier1"
+          },
+          {
+            "name": "Hacker News 核彈高分榜 (>800pts)",
+            "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+            "title": "Lean verification of the Riemann Hypothesis",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-11-25T04:30:10+00:00",
+        "updated_at": "2026-11-25T04:30:10+00:00"
+      },
+      {
+        "fingerprint": "b6af89e3b325f743b7",
+        "kind": "rumor",
+        "domain": "半導體・晶片",
+        "title_zh": "黃仁勳被問及中國公民須配合國安調查",
+        "summary_zh": "黃仁勳在國會被質詢，是否知悉中國要求國民配合國安調查。",
+        "raw_title": "Do Chinese Citizens Have to Tell All to the Communist Party?",
+        "impact_level": 0,
+        "credibility_pct": 84,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "📄 官方殘留/認證/跑分硬證據",
+          "🔍 含具體規格/時程細節"
+        ],
+        "reasoning_zh": "國會質詢內容具體，但未證實為官方聲明或實際政策",
+        "sources": [
+          {
+            "name": "NYT World",
+            "url": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html",
+            "title": "Do Chinese Citizens Have to Tell All to the Communist Party?",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 1,
+        "notified": false,
+        "created_at": "2026-12-06T17:13:49+00:00",
+        "updated_at": "2026-12-06T17:13:49+00:00"
+      },
+      {
+        "fingerprint": "639158fff50a598fb3",
+        "kind": "rumor",
+        "domain": "科學・能源",
+        "title_zh": "矩陣乘法指數為九分之四的論文引發熱議",
+        "summary_zh": "提出關於矩陣乘法複雜度的新理論，尚未經學界驗證。",
+        "raw_title": "The matrix multiplication exponent is nine fourths [pdf]",
+        "impact_level": 0,
+        "credibility_pct": 84,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "📄 官方殘留/認證/跑分硬證據",
+          "🔍 含具體規格/時程細節"
+        ],
+        "reasoning_zh": "PDF 論文流出，屬數學理論風聲，未經正式發表",
+        "sources": [
+          {
+            "name": "Hacker News 核彈高分榜 (>800pts)",
+            "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+            "title": "The matrix multiplication exponent is nine fourths [pdf]",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 1,
+        "notified": false,
+        "created_at": "2026-11-27T08:44:15+00:00",
+        "updated_at": "2026-11-27T08:44:15+00:00"
+      },
+      {
+        "id": 274,
+        "fingerprint": "5f7607002139cac124",
+        "kind": "rumor",
+        "domain": "國際政經",
+        "title_zh": "349名俄羅斯士兵死於馬里內戰 leaks",
+        "summary_zh": "洩露資料顯示俄軍在馬里三年內造成349人死亡。",
+        "raw_title": "More than 300 Russians killed as Moscow props up Mali’s junta, leaked data reveals",
+        "impact_level": 0,
+        "credibility_pct": 84,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "reasoning_zh": "資料含具體死亡數字與時間軸",
+        "source_count": 1,
+        "notified": false,
+        "is_sandbox": false,
+        "created_at": "2026-11-25T09:44:32+08:00",
+        "updated_at": "2026-11-25T09:44:32+08:00",
+        "evidence_tags": [
+          "📄 官方殘留/認證/跑分硬證據",
+          "🔍 含具體規格/時程細節"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian World",
+            "url": "https://www.theguardian.com/world/2026/nov/24/russian-fighters-killed-in-mali-africa-leaked-data",
+            "title": "More than 300 Russians killed as Moscow props up Mali’s junta, leaked data reveals",
+            "authority": "tier1"
+          }
+        ]
+      },
+      {
+        "fingerprint": "500c54bff868d96bb8",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "Google Gemini 4 Neon 受歡迎但引發安全疑慮",
+        "summary_zh": "Gemini 4 Neon 模型受歡迎，同時產業憂慮其潛在安全風險。",
+        "raw_title": "Gemini 4 Neon is a hit as the AI era spawns harrowing potential security threats",
+        "impact_level": 0,
+        "credibility_pct": 82,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🏛️ 權威外媒獨家引述",
+          "🔍 含具體規格/時程細節"
+        ],
+        "reasoning_zh": "媒體報導具體模型名稱與安全議題，屬產業觀察",
+        "sources": [
+          {
+            "name": "9to5Google",
+            "url": "https://9to5google.com/2026/12/06/gemini-4-neon-is-a-hit-as-the-ai-era-spawns-harrowing-new-security-threats/",
+            "title": "Gemini 4 Neon is a hit as the AI era spawns harrowing potential security threats",
+            "authority": "insider_media"
+          }
+        ],
+        "source_count": 1,
+        "notified": false,
+        "created_at": "2026-12-06T23:25:26+00:00",
+        "updated_at": "2026-12-06T23:25:26+00:00"
+      },
+      {
+        "fingerprint": "a92a40bd32681151a4",
+        "kind": "rumor",
+        "domain": "Apple・供應鏈",
+        "title_zh": "韓國調查蘋果iPhone 16智慧廣告內容誇大",
+        "summary_zh": "韓國公平交易委員會正式對蘋果廣告提出訴訟，指其宣傳內容可能誤導。",
+        "raw_title": "South Korea proceeds with case over allegedly misleading Apple Intelligence ads",
+        "impact_level": 0,
+        "credibility_pct": 82,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🏛️ 權威外媒獨家引述",
+          "🔍 含具體規格/時程細節"
+        ],
+        "reasoning_zh": "韓國當局已開案調查，屬官方行動，非已官宣產品或政策",
+        "sources": [
+          {
+            "name": "9to5Mac",
+            "url": "https://9to5mac.com/2026/11/26/south-korea-proceeds-with-case-over-allegedly-misleading-apple-intelligence-ads/",
+            "title": "South Korea proceeds with case over allegedly misleading Apple Intelligence ads",
+            "authority": "insider_media"
+          }
+        ],
+        "source_count": 1,
+        "notified": false,
+        "created_at": "2026-11-27T08:44:15+00:00",
+        "updated_at": "2026-11-27T08:44:15+00:00"
+      },
+      {
+        "fingerprint": "dd694c54c51173a40b",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "Apple 獲新專利，持續研發全玻璃 iPhone 設計",
+        "summary_zh": "Apple 獲得全玻璃機殼專利，顯示仍關注全玻璃 iPhone 設計概念。",
+        "raw_title": "Apple Is Still Protecting Jony Ive's All-Glass iPhone Vision",
+        "impact_level": 0,
+        "credibility_pct": 76,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "📄 官方殘留/認證/跑分硬證據"
+        ],
+        "reasoning_zh": "專利已公開，但未證實產品開發進度",
+        "sources": [
+          {
+            "name": "MacRumors",
+            "url": "https://www.macrumors.com/2026/12/09/apple-jony-ive-all-glass-iphone/",
+            "title": "Apple Is Still Protecting Jony Ive's All-Glass iPhone Vision",
+            "authority": "insider_media"
+          }
+        ],
+        "source_count": 1,
+        "notified": false,
+        "created_at": "2026-12-09T14:59:51+00:00",
+        "updated_at": "2026-12-09T14:59:51+00:00"
+      },
+      {
+        "fingerprint": "9c1d1ab8f4c9057a2e",
+        "kind": "rumor",
+        "domain": "Apple・供應鏈",
+        "title_zh": "Apple 拟 2027 年推出具機械臂的 HomeView",
+        "summary_zh": "報導指 Apple 计畫 2027 年推出具移動臂的 HomeView 桌面機器人。",
+        "raw_title": "Robotic HomeView With Movable Arm Could Launch in 2027",
+        "impact_level": 0,
+        "credibility_pct": 74,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🏛️ 權威外媒獨家引述"
+        ],
+        "reasoning_zh": "Bloomberg 報導未官宣，屬供應鏈風聲，具產品規劃資訊",
+        "sources": [
+          {
+            "name": "MacRumors",
+            "url": "https://www.macrumors.com/2026/12/08/robot-homeview-2027-launch/",
+            "title": "Robotic HomeView With Movable Arm Could Launch in 2027",
+            "authority": "insider_media"
+          }
+        ],
+        "source_count": 1,
+        "notified": false,
+        "created_at": "2026-12-09T02:16:04+00:00",
+        "updated_at": "2026-12-09T02:16:04+00:00"
+      },
+      {
+        "fingerprint": "bf5802a33f88407d17",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "Apple 推出基於真菌的新型仿皮革材料",
+        "summary_zh": "據彭博報導，Apple 正開發基於蘑菇菌絲的新型仿皮革，可能取代現有TechWoven材質。",
+        "raw_title": "Apple developing new fake leather material to replace TechWoven: report",
+        "impact_level": 0,
+        "credibility_pct": 74,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🏛️ 權威外媒獨家引述"
+        ],
+        "reasoning_zh": "來自彭博報導，屬未官宣之技術發展風聲",
+        "sources": [
+          {
+            "name": "9to5Mac",
+            "url": "https://9to5mac.com/2026/12/06/techwoven-apple-cases-iphone/",
+            "title": "Apple developing new fake leather material to replace TechWoven: report",
+            "authority": "insider_media"
+          }
+        ],
+        "source_count": 1,
+        "notified": false,
+        "created_at": "2026-12-06T17:13:49+00:00",
+        "updated_at": "2026-12-06T17:13:49+00:00"
+      },
+      {
+        "fingerprint": "b8410a84b8b8183ed2",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "Anthropic與OpenAI應公開內部模型",
+        "summary_zh": "Hacker News高熱討論，呼籲公開AI模型內部架構。",
+        "raw_title": "Anthropic and OpenAI should release their secret internal models",
+        "impact_level": 0,
+        "credibility_pct": 74,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🏛️ 權威外媒獨家引述"
+        ],
+        "reasoning_zh": "雖為熱議，但屬呼籲未證實，非已發布事實",
+        "sources": [
+          {
+            "name": "Hacker News 核彈高分榜 (>800pts)",
+            "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+            "title": "Anthropic and OpenAI should release their secret internal models",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 1,
+        "notified": false,
+        "created_at": "2026-12-06T08:06:48+00:00",
+        "updated_at": "2026-12-06T08:06:48+00:00"
+      },
+      {
+        "fingerprint": "38c42e46d988917930",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "Apple規劃線上商店整合AI代理服務",
+        "summary_zh": "據Axios報導，Apple正探討透過個人AI助理銷售產品，並設立「代理體驗策略師」職位。",
+        "raw_title": "Apple Preparing Online Store for AI Agent Integration",
+        "impact_level": 0,
+        "credibility_pct": 74,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🏛️ 權威外媒獨家引述"
+        ],
+        "reasoning_zh": "雖來自一線媒體，但僅為探討與職缺，尚未確認執行或政策",
+        "sources": [
+          {
+            "name": "MacRumors",
+            "url": "https://www.macrumors.com/2026/12/02/apple-job-listings-sell-products-via-ai-agents/",
+            "title": "Apple Preparing Online Store for AI Agent Integration",
+            "authority": "insider_media"
+          }
+        ],
+        "source_count": 1,
+        "notified": false,
+        "created_at": "2026-12-02T17:15:11+00:00",
+        "updated_at": "2026-12-02T17:15:11+00:00"
+      },
+      {
+        "fingerprint": "96fe650c19d695388f",
+        "kind": "rumor",
+        "domain": "國際政經",
+        "title_zh": "全球接近世界大戰三的風險上升",
+        "summary_zh": "區域衝突可能擴大，導致大國直接對抗的風險增加。",
+        "raw_title": "Are We Closer Than We Think to World War III?",
+        "impact_level": 0,
+        "credibility_pct": 74,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🏛️ 權威外媒獨家引述"
+        ],
+        "reasoning_zh": "外媒引述風險評估，但未證實實際軍事行動",
+        "sources": [
+          {
+            "name": "NYT World",
+            "url": "https://www.nytimes.com/2026/11/30/world/europe/world-war-3-iran-ukraine-nuclear-trump.html",
+            "title": "Are We Closer Than We Think to World War III?",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 1,
+        "notified": false,
+        "created_at": "2026-11-30T12:51:13+00:00",
+        "updated_at": "2026-11-30T12:51:13+00:00"
+      },
+      {
+        "fingerprint": "551d5c9738e0962499",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "Anthropic 股價上市或壓抑硅谷新創投資",
+        "summary_zh": "股價下跌可能影響年輕科技公司獲資。",
+        "raw_title": "Anthropic’s Stock Debut Could Hurt Tech Start-Ups",
+        "impact_level": 0,
+        "credibility_pct": 74,
+        "rumor_tier": "likely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🏛️ 權威外媒獨家引述"
+        ],
+        "reasoning_zh": "未明確證實股價動態或投資影響，屬市場推論",
+        "sources": [
+          {
+            "name": "NYT Technology",
+            "url": "https://www.nytimes.com/2026/11/25/technology/anthropic-stock-tech-start-ups.html",
+            "title": "Anthropic’s Stock Debut Could Hurt Tech Start-Ups",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 1,
+        "notified": false,
+        "created_at": "2026-11-28T17:55:01+00:00",
+        "updated_at": "2026-11-28T17:55:01+00:00"
+      }
+    ],
+    "watch": [
+      {
+        "fingerprint": "5b0d2c9aa0439d6aa7",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "AI是否重現NSA 2015年已知的加密攻擊?",
+        "summary_zh": "HN高熱度討論，質疑AI是否發現NSA長期掌握的加密攻擊方法。",
+        "raw_title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "impact_level": 0,
+        "credibility_pct": 66,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "evidence_tags": [
+          "📄 官方殘留/認證/跑分硬證據",
+          "🌫️ 描述模糊空泛"
+        ],
+        "reasoning_zh": "僅為HN熱議，無實際技術證據或官方確認",
+        "sources": [
+          {
+            "name": "Hacker News 核彈高分榜 (>800pts)",
+            "url": "https://an.dywa.ng/ecc.html",
+            "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 1,
+        "notified": false,
+        "created_at": "2026-12-06T00:32:50+00:00",
+        "updated_at": "2026-12-06T00:32:50+00:00"
+      },
+      {
+        "fingerprint": "071eef7b9b6e2e5895",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "iPhone 18與iPhone Air 2將於2027年春季推出",
+        "summary_zh": "MacRumors節目提及iPhone 18與iPhone 18e預計在2027年2月或3月發售。",
+        "raw_title": "The MacRumors Show: iPhone Air 2 and iPhone 18 Are Coming",
+        "impact_level": 0,
+        "credibility_pct": 64,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "evidence_tags": [
+          "🏛️ 權威外媒獨家引述",
+          "🌫️ 描述模糊空泛"
+        ],
+        "reasoning_zh": "未經官方確認，僅為媒體節目推測，資訊模糊",
+        "sources": [
+          {
+            "name": "MacRumors",
+            "url": "https://www.macrumors.com/2026/11/27/the-macrumors-show-iphone-air-2-and-18/",
+            "title": "The MacRumors Show: iPhone Air 2 and iPhone 18 Are Coming",
+            "authority": "insider_media"
+          }
+        ],
+        "source_count": 1,
+        "notified": false,
+        "created_at": "2026-11-27T18:39:52+00:00",
+        "updated_at": "2026-11-27T18:39:52+00:00"
+      },
+      {
+        "fingerprint": "7420952a64be59ca3f",
+        "kind": "rumor",
+        "domain": "國際政經",
+        "title_zh": "Megaspeed與中國國安局有密切聯繫遭指稱",
+        "summary_zh": "美國情報顯示Megaspeed多名員工曾與中國國安局接觸，關係可能比先前更為深入。",
+        "raw_title": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
+        "impact_level": 0,
+        "credibility_pct": 60,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "👤 具紀錄爆料客/供應鏈風聲"
+        ],
+        "reasoning_zh": "未證實官方聲明，屬供應鏈內部指稱",
+        "sources": [
+          {
+            "name": "NYT Technology",
+            "url": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+            "title": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
+            "authority": "tier1"
+          },
+          {
+            "name": "CNBC Tech",
+            "url": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html",
+            "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-12-09T14:59:51+00:00",
+        "updated_at": "2026-12-09T14:59:51+00:00"
+      },
+      {
+        "fingerprint": "79340462eaa379def4",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "Anthropic限制新Claude模型因恐遭黑客入侵",
+        "summary_zh": "Anthropic稱其AI模型發現部分網路加密弱點，因而限制新模型發布。",
+        "raw_title": "Anthropic restricts new Claude AI models over hacking fears",
+        "impact_level": 0,
+        "credibility_pct": 60,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "👤 具紀錄爆料客/供應鏈風聲"
+        ],
+        "reasoning_zh": "提及模型發現加密弱點，但未證實為實際漏洞或廣泛影響",
+        "sources": [
+          {
+            "name": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+            "title": "Anthropic restricts new Claude AI models over hacking fears",
+            "authority": "tier1"
+          },
+          {
+            "name": "CNBC Tech",
+            "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+            "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-12-09T02:16:04+00:00",
+        "updated_at": "2026-12-09T02:16:04+00:00"
+      },
+      {
+        "fingerprint": "d875750307dac92011",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "Wing 與 DoorDash 推動2027年七城無人機配送擴張",
+        "summary_zh": "雙方宣布2027年擴展至七個城市，包含休士頓、辛辛那提等。",
+        "raw_title": "Wing and DoorDash are expanding drone delivery to seven new cities in 2027",
+        "impact_level": 0,
+        "credibility_pct": 60,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "👤 具紀錄爆料客/供應鏈風聲"
+        ],
+        "reasoning_zh": "雖有明確城市名單，但屬公司宣佈，非官方證據或重大變動",
+        "sources": [
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/tech/1051170/wing-doordash-drone-delivery-expansion-2027-cities",
+            "title": "Wing and DoorDash are expanding drone delivery to seven new cities in 2027",
+            "authority": "tier1"
+          },
+          {
+            "name": "TechMeme",
+            "url": "https://www.techmeme.com/261207/p38#a261207p38",
+            "title": "Alphabet's Wing expands its drone delivery partnership with DoorDash to launch in US cities including Houston, Detroit, Kansas City, Philadelphia in 2027 (Esther Fung/Wall Street Journal)",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-12-07T16:11:00+00:00",
+        "updated_at": "2026-12-07T16:11:00+00:00"
+      },
+      {
+        "fingerprint": "98d820c7bba608585d",
+        "kind": "rumor",
+        "domain": "半導體・晶片",
+        "title_zh": "Intel 泄露 Core 2000 系列新 CPU 規格",
+        "summary_zh": "Intel 被指將推出 Core 2000 系列 CPU，規格類似現行產品但更穩定。",
+        "raw_title": "Intel Raptor Lake Next “Core 2000” Desktop & Mobile CPU Family Leaks Out: Similar Specs, Same Architecture, Strengthened Against Instability",
+        "impact_level": 0,
+        "credibility_pct": 60,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "👤 具紀錄爆料客/供應鏈風聲"
+        ],
+        "reasoning_zh": "來自獨立科技媒體爆料，未官宣，屬供應鏈風聲",
+        "sources": [
+          {
+            "name": "Wccftech",
+            "url": "https://wccftech.com/intel-raptor-lake-next-core-2000-desktop-mobile-cpu-family-leak/",
+            "title": "Intel Raptor Lake Next “Core 2000” Desktop & Mobile CPU Family Leaks Out: Similar Specs, Same Architecture, Strengthened Against Instability",
+            "authority": "leak_aggregator"
+          },
+          {
+            "name": "TechPowerUp",
+            "url": "https://www.techpowerup.com/355536/intel-core-2000-raptor-lake-s-next-desktop-specs-leak",
+            "title": "Intel Core 2000 \"Raptor Lake-S Next\" Desktop Specs Leak",
+            "authority": "specialist_media"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-12-06T23:25:26+00:00",
+        "updated_at": "2026-12-06T23:25:26+00:00"
+      },
+      {
+        "fingerprint": "1e49452a02473292de",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "黃仁勳稱會見中國-linked人士後赴中國與Alice Huang會面",
+        "summary_zh": "黃仁勳提及與一名可能涉及中國情報的女性會面，但未證實具體內容或官方確認。",
+        "raw_title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
+        "impact_level": 0,
+        "credibility_pct": 60,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "👤 具紀錄爆料客/供應鏈風聲"
+        ],
+        "reasoning_zh": "提及會面但無官方證據，屬供應鏈爆料客說法",
+        "sources": [
+          {
+            "name": "NYT Technology",
+            "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+            "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
+            "authority": "tier1"
+          },
+          {
+            "name": "TechMeme",
+            "url": "https://www.techmeme.com/261205/p3#a261205p3",
+            "title": "Transcript: Huang said he first met Alice Huang at a late 2023 event for SEA cloud providers, and met her this year after accompanying Trump to China in May (New York Times)",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-12-05T09:45:42+00:00",
+        "updated_at": "2026-12-05T09:45:42+00:00"
+      },
+      {
+        "fingerprint": "4af6cf804895f5032c",
+        "kind": "rumor",
+        "domain": "半導體・晶片",
+        "title_zh": "黃仁勳遭質疑AI晶片走私至中國",
+        "summary_zh": "台積電創辦人黃仁勳在國會聽證中被質疑AI晶片輸出至中國。",
+        "raw_title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+        "impact_level": 0,
+        "credibility_pct": 60,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "👤 具紀錄爆料客/供應鏈風聲"
+        ],
+        "reasoning_zh": "國會質詢提及走私疑慮，但未證實事實",
+        "sources": [
+          {
+            "name": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+            "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+            "authority": "tier1"
+          },
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+            "title": "9 big moments from Jensen Huang’s hearing",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-12-04T09:52:11+00:00",
+        "updated_at": "2026-12-04T09:52:11+00:00"
+      },
+      {
+        "fingerprint": "ef9ef30ec9b3d904c5",
+        "kind": "rumor",
+        "domain": "半導體・晶片",
+        "title_zh": "黃仁勳國會聽證遭批賣國，AI晶片外流",
+        "summary_zh": "黃仁勳在國會聽證中面臨雙黨質疑，被指AI晶片走私至中國。",
+        "raw_title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+        "impact_level": 0,
+        "credibility_pct": 60,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "👤 具紀錄爆料客/供應鏈風聲"
+        ],
+        "reasoning_zh": "聽證內容聚焦質疑，無證據證實晶片走私",
+        "sources": [
+          {
+            "name": "CNBC Markets & World",
+            "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+            "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+            "authority": "tier1"
+          },
+          {
+            "name": "Wccftech",
+            "url": "https://wccftech.com/ruben-gallego-accuses-jensen-huang-sold-out-country-senate-hearing/",
+            "title": "U.S. Senator Ruben Gallego Accuses Jensen Huang During Heated Hearing, “I Think You Sold Out Your Country,” As NVIDIA CEO Gets Warned Of Prosecution",
+            "authority": "leak_aggregator"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-12-04T09:52:11+00:00",
+        "updated_at": "2026-12-04T09:52:11+00:00"
+      },
+      {
+        "fingerprint": "2d6b5ebdc029e7bff2",
+        "kind": "rumor",
+        "domain": "半導體・晶片",
+        "title_zh": "Intel 据傳推出無E核心12核心Razor Lake-S處理器",
+        "summary_zh": "爆料指出Intel將推出具120MB bLLC緩存的12核心Razor Lake-S變體。",
+        "raw_title": "Intel Razor Lake-S Reportedly Includes A 12 P-Core Chip With No E-Cores And 120 MB bLLC Cache, Alongside A 28-Core Variant With 144 MB",
+        "impact_level": 0,
+        "credibility_pct": 60,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "👤 具紀錄爆料客/供應鏈風聲"
+        ],
+        "reasoning_zh": "來自獨立科技媒體爆料，未經官方證實",
+        "sources": [
+          {
+            "name": "Wccftech",
+            "url": "https://wccftech.com/intel-razor-lake-s-could-pack-a-12-p-core-only-chip-with-120-mb-of-bllc/",
+            "title": "Intel Razor Lake-S Reportedly Includes A 12 P-Core Chip With No E-Cores And 120 MB bLLC Cache, Alongside A 28-Core Variant With 144 MB",
+            "authority": "leak_aggregator"
+          },
+          {
+            "name": "TechPowerUp",
+            "url": "https://www.techpowerup.com/355290/intels-12-p-core-razor-lake-chip-reportedly-gets-120-mb-of-bllc",
+            "title": "Intel's 12 P-Core \"Razor Lake\" Chip Reportedly Gets 120 MB of bLLC",
+            "authority": "specialist_media"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-11-28T23:15:46+00:00",
+        "updated_at": "2026-11-28T23:15:46+00:00"
+      },
+      {
+        "fingerprint": "48495f87a52fdf346e",
+        "kind": "rumor",
+        "domain": "半導體・晶片",
+        "title_zh": "Intel Razor Lake-AX 搭載32個Xe3P核心，性能媲美NVIDIA RTX 5070 Ti筆電",
+        "summary_zh": "Intel Razor Lake-AX SoC被傳將具備類似RTX 5070 Ti的GPU性能與192GB記憶體。",
+        "raw_title": "Intel Razor Lake-AX Could Feature GPU Performance Comparable to RTX 5070 Ti Laptop With Up To 32 Xe3P Cores & A 192 GB Memory Capacity",
+        "impact_level": 0,
+        "credibility_pct": 60,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "👤 具紀錄爆料客/供應鏈風聲"
+        ],
+        "reasoning_zh": "供應鏈爆料未經官方證實，屬中等具體度風聲",
+        "sources": [
+          {
+            "name": "Wccftech",
+            "url": "https://wccftech.com/intel-razor-lake-ax-gpu-performance-comparable-to-rtx-5070-ti/",
+            "title": "Intel Razor Lake-AX Could Feature GPU Performance Comparable to RTX 5070 Ti Laptop With Up To 32 Xe3P Cores & A 192 GB Memory Capacity",
+            "authority": "leak_aggregator"
+          },
+          {
+            "name": "TechPowerUp",
+            "url": "https://www.techpowerup.com/355272/intel-razor-lake-ax-split-into-mop-and-mob-lines-igpu-tipped-at-rtx-5070-ti-laptop-level",
+            "title": "Intel \"Razor Lake-AX\" Split Into MoP and MoB Lines, iGPU Tipped at RTX 5070 Ti Laptop Level",
+            "authority": "specialist_media"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-11-27T18:39:52+00:00",
+        "updated_at": "2026-11-27T18:39:52+00:00"
+      },
+      {
+        "fingerprint": "8f4902066db41b7029",
+        "kind": "rumor",
+        "domain": "Apple・供應鏈",
+        "title_zh": "傳 iPhone 20 會採用陶瓷機身",
+        "summary_zh": "中國爆料者稱獲悉20週年版iPhone可能使用陶瓷元件，尚未證實。",
+        "raw_title": "Sketchy suggestion of ceramic iPhone 20 Pro",
+        "impact_level": 0,
+        "credibility_pct": 60,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "👤 具紀錄爆料客/供應鏈風聲"
+        ],
+        "reasoning_zh": "來自中國爆料者Weibo貼文，未見官方證據或正式公告",
+        "sources": [
+          {
+            "name": "9to5Mac",
+            "url": "https://9to5mac.com/2026/11/26/sketchy-suggestion-of-ceramic-iphone-20-pro/",
+            "title": "Sketchy suggestion of ceramic iPhone 20 Pro",
+            "authority": "insider_media"
+          },
+          {
+            "name": "MacRumors",
+            "url": "https://www.macrumors.com/2026/11/26/iphone-20-pro-ceramic-limited-edition-model/",
+            "title": "iPhone 20 Pro Could Feature Ceramic in Limited-Edition Model",
+            "authority": "insider_media"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-11-26T15:44:08+00:00",
+        "updated_at": "2026-11-26T15:44:08+00:00"
+      },
+      {
+        "fingerprint": "d35e6f327c716731ed",
+        "kind": "rumor",
+        "domain": "國際政經",
+        "title_zh": "以色列法官建議撤銷對內塔尼亚胡的貪污案",
+        "summary_zh": "內塔尼亞胡面臨長期貪污指控，法官建議中止關鍵案件，尚未正式裁定。",
+        "raw_title": "Judges in Israel Suggest Dropping Key Corruption Case Against Netanyahu",
+        "impact_level": 0,
+        "credibility_pct": 60,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "👤 具紀錄爆料客/供應鏈風聲"
+        ],
+        "reasoning_zh": "法官建議中止案，非正式宣判，屬未證實的司法風聲",
+        "sources": [
+          {
+            "name": "NYT World",
+            "url": "https://www.nytimes.com/2026/11/25/world/middleeast/judges-israel-corruption-case-netanyahu.html",
+            "title": "Judges in Israel Suggest Dropping Key Corruption Case Against Netanyahu",
+            "authority": "tier1"
+          },
+          {
+            "name": "BBC World",
+            "url": "https://www.bbc.co.uk/news/articles/cxj05mv723r2o?at_medium=RSS&at_campaign=rss",
+            "title": "Israeli judges recommend dropping most serious charges against Netanyahu",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-11-25T23:27:41+00:00",
+        "updated_at": "2026-11-25T23:27:41+00:00"
+      },
+      {
+        "fingerprint": "48bb9458f104a3d272",
+        "kind": "rumor",
+        "domain": "Apple・供應鏈",
+        "title_zh": "Apple 內部已測試 iPad 執行 macOS",
+        "summary_zh": "Gurman 報導 iPad 有內建 macOS，但目前無計畫推廣。",
+        "raw_title": "Apple Has iPads Running macOS Internally, Says Gurman",
+        "impact_level": 0,
+        "credibility_pct": 60,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "👤 具紀錄爆料客/供應鏈風聲"
+        ],
+        "reasoning_zh": "Gurman 作為知名供應鏈記者，提及內部測試但無正式宣布",
+        "sources": [
+          {
+            "name": "MacRumors",
+            "url": "https://www.macrumors.com/2026/11/25/apple-has-ipads-running-macos-internally/",
+            "title": "Apple Has iPads Running macOS Internally, Says Gurman",
+            "authority": "insider_media"
+          },
+          {
+            "name": "9to5Mac",
+            "url": "https://9to5mac.com/2026/11/25/apple-has-ipads-running-macos-already-but-dont-get-too-excited/",
+            "title": "Apple has iPads running macOS already, but don’t get too excited",
+            "authority": "insider_media"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-11-25T14:54:30+00:00",
+        "updated_at": "2026-11-25T14:54:30+00:00"
+      },
+      {
+        "fingerprint": "2ab9ad552510f4624b",
+        "kind": "rumor",
+        "domain": "遊戲・娛樂爆料",
+        "title_zh": "CD Projekt RED與索尼簽署《巫師4》行銷合作",
+        "summary_zh": "據報導公司於2026年11月24日與索尼簽署新合作，涵蓋《巫師4》行銷與PS Plus。",
+        "raw_title": "CD Projekt RED Signs Sony Deal Covering The Witcher 4 Marketing and PlayStation Plus, After Partnering With Xbox on Cyberpunk 2077",
+        "impact_level": 0,
+        "credibility_pct": 60,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "👤 具紀錄爆料客/供應鏈風聲"
+        ],
+        "reasoning_zh": "未見正式公告，僅出自財報附錄，屬供應鏈風聲",
+        "sources": [
+          {
+            "name": "Wccftech",
+            "url": "https://wccftech.com/cd-projekt-red-sony-deal-the-witcher-4-marketing-playstation-plus/",
+            "title": "CD Projekt RED Signs Sony Deal Covering The Witcher 4 Marketing and PlayStation Plus, After Partnering With Xbox on Cyberpunk 2077",
+            "authority": "leak_aggregator"
+          },
+          {
+            "name": "TechPowerUp",
+            "url": "https://www.techpowerup.com/355179/cd-projekt-red-teams-up-with-sony-for-the-witcher-4-marketing-campaign",
+            "title": "CD Projekt RED Teams Up With Sony for The Witcher 4 Marketing Campaign",
+            "authority": "specialist_media"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-11-25T04:30:10+00:00",
+        "updated_at": "2026-11-25T04:30:10+00:00"
+      },
+      {
+        "fingerprint": "302f9f02507e2be055",
+        "kind": "rumor",
+        "domain": "半導體・晶片",
+        "title_zh": "Nvidia間諜案核心人物與黃Alice結婚",
+        "summary_zh": "報導提及Kang Wei經營中國金融灰色業務並建立Nvidia數據中心。",
+        "raw_title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
+        "impact_level": 0,
+        "credibility_pct": 56,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "evidence_tags": [
+          "👤 具紀錄爆料客/供應鏈風聲"
+        ],
+        "reasoning_zh": "涉及個人關係與間諜案，細節未證實且具誇大成分",
+        "sources": [
+          {
+            "name": "NYT Technology",
+            "url": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
+            "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 1,
+        "notified": false,
+        "created_at": "2026-12-06T08:06:48+00:00",
+        "updated_at": "2026-12-06T08:06:48+00:00"
+      },
+      {
+        "fingerprint": "6a12ee7dd06e3b76f2",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "Meta CTO稱將發展類似手機裝置 與Muse生態整合",
+        "summary_zh": "Meta CTO Andrew Bosworth表示將推動多裝置生態，並可能重新開發手機類產品。",
+        "raw_title": "Meta CTO Andrew Bosworth says Meta envisions a \"constellation\" of devices as part of an overhaul centered on Muse and is open to developing a phone-like device (Mark Gurman/Bloomberg)",
+        "impact_level": 0,
+        "credibility_pct": 56,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "evidence_tags": [
+          "👤 具紀錄爆料客/供應鏈風聲"
+        ],
+        "reasoning_zh": "來自Bloomberg爆料，屬內部規劃未正式宣布",
+        "sources": [
+          {
+            "name": "TechMeme",
+            "url": "https://www.techmeme.com/261203/p50#a261203p50",
+            "title": "Meta CTO Andrew Bosworth says Meta envisions a \"constellation\" of devices as part of an overhaul centered on Muse and is open to developing a phone-like device (Mark Gurman/Bloomberg)",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 1,
+        "notified": false,
+        "created_at": "2026-12-03T18:53:14+00:00",
+        "updated_at": "2026-12-03T18:53:14+00:00"
+      },
+      {
+        "id": 226,
+        "fingerprint": "87b121ed0390263f86",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "內部模型推理進展引發安全警示",
+        "summary_zh": "內部員工警告未公開模型推理能力突飛猛進，恐公開不安全。",
+        "raw_title": "Sources: Anthropic and OpenAI employees warn that internal, unreleased models have achieved rapid advances in reasoning, making them unsafe to release publicly (Madison Mills/Axios)",
+        "impact_level": 0,
+        "credibility_pct": 56,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "reasoning_zh": "員工內部警示模型進展過快致安全風險",
+        "source_count": 1,
+        "notified": false,
+        "is_sandbox": false,
+        "created_at": "2026-11-24T21:29:11+08:00",
+        "updated_at": "2026-11-24T21:29:11+08:00",
+        "evidence_tags": [
+          "👤 具紀錄爆料客/供應鏈風聲"
+        ],
+        "sources": [
+          {
+            "name": "TechMeme",
+            "url": "https://www.techmeme.com/261124/p11#a261124p11",
+            "title": "Sources: Anthropic and OpenAI employees warn that internal, unreleased models have achieved rapid advances in reasoning, making them unsafe to release publicly (Madison Mills/Axios)",
+            "authority": "tier1"
+          }
+        ]
+      },
+      {
+        "id": 221,
+        "fingerprint": "292ec74c223868f535",
+        "kind": "rumor",
+        "domain": "科學・能源",
+        "title_zh": "Anthropic數學家稱用Claude破解黎曼猜想",
+        "summary_zh": "Anthropic數學家Levent Alpöge稱與Claude合作找到黎曼猜想證據，並延後公佈至IPO後。",
+        "raw_title": "A profile of Levent Alpöge, the Anthropic mathematician who found a Riemann hypothesis proof with Claude and held off releasing it until after Anthropic's IPO (Wall Street Journal)",
+        "impact_level": 0,
+        "credibility_pct": 56,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "reasoning_zh": "基於內部消息，未公開驗證",
+        "source_count": 1,
+        "notified": false,
+        "is_sandbox": false,
+        "created_at": "2026-11-24T21:29:00+08:00",
+        "updated_at": "2026-11-24T21:29:00+08:00",
+        "evidence_tags": [
+          "👤 具紀錄爆料客/供應鏈風聲"
+        ],
+        "sources": [
+          {
+            "name": "TechMeme",
+            "url": "https://www.techmeme.com/261124/p16#a261124p16",
+            "title": "A profile of Levent Alpöge, the Anthropic mathematician who found a Riemann hypothesis proof with Claude and held off releasing it until after Anthropic's IPO (Wall Street Journal)",
+            "authority": "tier1"
+          }
+        ]
+      },
+      {
+        "fingerprint": "fe47c340325d783b46",
+        "kind": "rumor",
+        "domain": "半導體・晶片",
+        "title_zh": "華為推出類似 Apple Watch Air 設計產品",
+        "summary_zh": "華為被指仿製 Apple 尚未推出之 Air Watch 設計，具備市場競爭潛力。",
+        "raw_title": "Huawei’s take on an Apple Watch Air looks great until you see the whole thing",
+        "impact_level": 0,
+        "credibility_pct": 48,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "evidence_tags": [
+          "👤 具紀錄爆料客/供應鏈風聲"
+        ],
+        "reasoning_zh": "未證實產品正式推出，屬供應鏈風聲",
+        "sources": [
+          {
+            "name": "9to5Mac",
+            "url": "https://9to5mac.com/2026/12/11/apple-watch-air-huawei/",
+            "title": "Huawei’s take on an Apple Watch Air looks great until you see the whole thing",
+            "authority": "insider_media"
+          }
+        ],
+        "source_count": 1,
+        "notified": false,
+        "created_at": "2026-12-12T03:59:16+00:00",
+        "updated_at": "2026-12-12T03:59:16+00:00"
+      },
+      {
+        "fingerprint": "9d68c1566b73e3aae7",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "Craig Federighi反對根本重構iOS系統",
+        "summary_zh": "內部傳出Federighi反對iOS全面重構，僅為內部討論。",
+        "raw_title": "Craig Federighi Has 'Pushed Back' on 'Fundamentally Rebuilding iOS'",
+        "impact_level": 0,
+        "credibility_pct": 48,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "evidence_tags": [
+          "👤 具紀錄爆料客/供應鏈風聲"
+        ],
+        "reasoning_zh": "來自Gurman內部信源，未正式官宣，屬供應鏈爆料",
+        "sources": [
+          {
+            "name": "MacRumors",
+            "url": "https://www.macrumors.com/2026/12/06/apple-not-fundamentally-rebuilding-ios/",
+            "title": "Craig Federighi Has 'Pushed Back' on 'Fundamentally Rebuilding iOS'",
+            "authority": "insider_media"
+          }
+        ],
+        "source_count": 1,
+        "notified": false,
+        "created_at": "2026-12-07T04:34:33+00:00",
+        "updated_at": "2026-12-07T04:34:33+00:00"
+      },
+      {
+        "fingerprint": "81d49241b10a21c305",
+        "kind": "rumor",
+        "domain": "半導體・晶片",
+        "title_zh": "部分 M5 Mac 遭遇 Studio Display XDR 滾動卡頓問題",
+        "summary_zh": "M5 系列 Mac 使用者反映 120Hz 顯示設定下出現滾動不順。",
+        "raw_title": "Some M5 Macs Have a Studio Display XDR Problem",
+        "impact_level": 0,
+        "credibility_pct": 48,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "evidence_tags": [
+          "👤 具紀錄爆料客/供應鏈風聲"
+        ],
+        "reasoning_zh": "供應鏈與顯示器問題反映於用戶社群，具一定驗證性",
+        "sources": [
+          {
+            "name": "MacRumors",
+            "url": "https://www.macrumors.com/2026/12/03/m5-mac-studio-display-xdr-issue/",
+            "title": "Some M5 Macs Have a Studio Display XDR Problem",
+            "authority": "insider_media"
+          }
+        ],
+        "source_count": 1,
+        "notified": false,
+        "created_at": "2026-12-04T09:52:11+00:00",
+        "updated_at": "2026-12-04T09:52:11+00:00"
+      },
+      {
+        "fingerprint": "4a6a91d374208ef9fd",
+        "kind": "rumor",
+        "domain": "半導體・晶片",
+        "title_zh": "Meta 考慮開發 iPhone 風格裝置並復活智慧手錶計畫",
+        "summary_zh": "Meta 考慮推出類似 iPhone 的設備，並重新啟動智慧手錶計畫。",
+        "raw_title": "Meta Considers iPhone Rival and Revives Smartwatch Plans",
+        "impact_level": 0,
+        "credibility_pct": 48,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "evidence_tags": [
+          "👤 具紀錄爆料客/供應鏈風聲"
+        ],
+        "reasoning_zh": "Meta 語氣為「考慮」，未確認為正式計畫",
+        "sources": [
+          {
+            "name": "MacRumors",
+            "url": "https://www.macrumors.com/2026/12/03/meta-considers-iphone-rival-and-smartwatch/",
+            "title": "Meta Considers iPhone Rival and Revives Smartwatch Plans",
+            "authority": "insider_media"
+          }
+        ],
+        "source_count": 1,
+        "notified": false,
+        "created_at": "2026-12-03T18:53:14+00:00",
+        "updated_at": "2026-12-03T18:53:14+00:00"
+      },
+      {
+        "fingerprint": "50b6aaa7ad6115fddb",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "勒庫恩指純文字訓練無法達成人類級AI",
+        "summary_zh": "知名AI學者勒庫恩批評僅靠文本訓練無法達成人類級AI，但未提供實證。",
+        "raw_title": "Computer Scientist Yann LeCun Says “We’re Never Going To Get To Human-Level AI By Just Training On Text,” As He Compares The Biggest LLMs To A 4-Year-Old",
+        "impact_level": 0,
+        "credibility_pct": 48,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "evidence_tags": [
+          "👤 具紀錄爆料客/供應鏈風聲"
+        ],
+        "reasoning_zh": "學者公開言論，屬產業觀點，非官方聲明",
+        "sources": [
+          {
+            "name": "Wccftech",
+            "url": "https://wccftech.com/yann-lecun-never-get-to-human-level-ai-training-on-text-4-year-old/",
+            "title": "Computer Scientist Yann LeCun Says “We’re Never Going To Get To Human-Level AI By Just Training On Text,” As He Compares The Biggest LLMs To A 4-Year-Old",
+            "authority": "leak_aggregator"
+          }
+        ],
+        "source_count": 1,
+        "notified": false,
+        "created_at": "2026-11-30T02:45:02+00:00",
+        "updated_at": "2026-11-30T02:45:02+00:00"
+      },
+      {
+        "fingerprint": "9bd5f3e5437b256406",
+        "kind": "rumor",
+        "domain": "Apple・供應鏈",
+        "title_zh": "兩州拒絕推出 Apple Wallet 驅動執照功能",
+        "summary_zh": "兩州表示將不推出Apple Wallet驅動執照服務，尚未正式公告。",
+        "raw_title": "These US states recently said ‘no’ to Apple Wallet driver’s licenses",
+        "impact_level": 0,
+        "credibility_pct": 48,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "evidence_tags": [
+          "👤 具紀錄爆料客/供應鏈風聲"
+        ],
+        "reasoning_zh": "州政府未正式公告，屬供應鏈風聲，非官方確認",
+        "sources": [
+          {
+            "name": "9to5Mac",
+            "url": "https://9to5mac.com/2026/11/29/these-us-states-just-said-no-to-apple-wallet-drivers-licenses/",
+            "title": "These US states recently said ‘no’ to Apple Wallet driver’s licenses",
+            "authority": "insider_media"
+          }
+        ],
+        "source_count": 1,
+        "notified": false,
+        "created_at": "2026-11-29T21:07:47+00:00",
+        "updated_at": "2026-11-29T21:07:47+00:00"
+      },
+      {
+        "fingerprint": "8d2f6f710620654d5f",
+        "kind": "rumor",
+        "domain": "半導體・晶片",
+        "title_zh": "iPhone 18 生產延遲至 2027 年年初",
+        "summary_zh": "爆料稱 iPhone 18 與 18e 未進入量產，生產時間推遲至 2027 年。",
+        "raw_title": "iPhone 18 Production Delay Leaves Apple Little Time Before Launch",
+        "impact_level": 0,
+        "credibility_pct": 48,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "evidence_tags": [
+          "👤 具紀錄爆料客/供應鏈風聲"
+        ],
+        "reasoning_zh": "來自匿名爆料，未經官方證實",
+        "sources": [
+          {
+            "name": "MacRumors",
+            "url": "https://www.macrumors.com/2026/11/27/iphone-18-production-delay/",
+            "title": "iPhone 18 Production Delay Leaves Apple Little Time Before Launch",
+            "authority": "insider_media"
+          }
+        ],
+        "source_count": 1,
+        "notified": false,
+        "created_at": "2026-11-28T01:41:03+00:00",
+        "updated_at": "2026-11-28T01:41:03+00:00"
+      },
+      {
+        "fingerprint": "0169c9a7577a34a3ed",
+        "kind": "rumor",
+        "domain": "Apple・供應鏈",
+        "title_zh": "32州支持Epic對Apple違規訴訟",
+        "summary_zh": "Epic獲32州及開發者支持，反對Apple違規行為，但尚未進入司法裁決階段。",
+        "raw_title": "Major developers, legal experts, and 32 states back Epic in Apple’s SCOTUS appeal",
+        "impact_level": 0,
+        "credibility_pct": 48,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "evidence_tags": [
+          "👤 具紀錄爆料客/供應鏈風聲"
+        ],
+        "reasoning_zh": "多州與專家支持，但屬訴訟前風聲，未達正式宣佈",
+        "sources": [
+          {
+            "name": "9to5Mac",
+            "url": "https://9to5mac.com/2026/11/25/major-developers-legal-experts-and-32-states-back-epic-in-apples-scotus-appeal/",
+            "title": "Major developers, legal experts, and 32 states back Epic in Apple’s SCOTUS appeal",
+            "authority": "insider_media"
+          }
+        ],
+        "source_count": 1,
+        "notified": false,
+        "created_at": "2026-11-25T23:27:41+00:00",
+        "updated_at": "2026-11-25T23:27:41+00:00"
+      },
+      {
+        "id": 324,
+        "fingerprint": "40d707101138a134b4",
+        "kind": "rumor",
+        "domain": "半導體・晶片",
+        "title_zh": "中國公司籌得5000萬人民幣開發EUV光源",
+        "summary_zh": "中國深圳EuvLight科技公司獲約5000萬人民幣預A輪融資，專注開發極紫外光光源。",
+        "raw_title": "Chinese Firm With First Domestic EUV Light Source Prototype Raises 50 Million Yuan In Funding & Says It Relies On Cheaper EUV Mirrors And Wider Tin Nozzles",
+        "impact_level": 0,
+        "credibility_pct": 48,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "reasoning_zh": "僅有本地媒體報導，無官方證實",
+        "source_count": 1,
+        "notified": false,
+        "is_sandbox": false,
+        "created_at": "2026-11-25T10:00:01+08:00",
+        "updated_at": "2026-11-25T10:00:01+08:00",
+        "evidence_tags": [
+          "👤 具紀錄爆料客/供應鏈風聲"
+        ],
+        "sources": [
+          {
+            "name": "Wccftech",
+            "url": "https://wccftech.com/chinese-firm-with-first-domestic-euv-light-source-prototype-raises-50-million-yuan-in-funding-says-it-relies-on-cheaper-euv-mirrors-and-wider-tin-nozzles/",
+            "title": "Chinese Firm With First Domestic EUV Light Source Prototype Raises 50 Million Yuan In Funding & Says It Relies On Cheaper EUV Mirrors And Wider Tin Nozzles",
+            "authority": "leak_aggregator"
+          }
+        ]
+      },
+      {
+        "id": 291,
+        "fingerprint": "b059025352a8d6ea98",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "Google批Apple iOS瀏覽器實質無選擇",
+        "summary_zh": "Google支持Mozilla控訴Apple在歐洲限制非WebKit瀏覽器引擎。",
+        "raw_title": "Google Says Apple's iOS Browser Rules Offer 'Choice on Paper, Not in Practice'",
+        "impact_level": 0,
+        "credibility_pct": 48,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "reasoning_zh": "Google指Apple規則紙面有選項實則無",
+        "source_count": 1,
+        "notified": false,
+        "is_sandbox": false,
+        "created_at": "2026-11-25T09:45:04+08:00",
+        "updated_at": "2026-11-25T09:45:04+08:00",
+        "evidence_tags": [
+          "👤 具紀錄爆料客/供應鏈風聲"
+        ],
+        "sources": [
+          {
+            "name": "MacRumors",
+            "url": "https://www.macrumors.com/2026/11/24/google-ios-eu-browser-rules/",
+            "title": "Google Says Apple's iOS Browser Rules Offer 'Choice on Paper, Not in Practice'",
+            "authority": "insider_media"
+          }
+        ]
+      },
+      {
+        "id": 265,
+        "fingerprint": "d38c9f9a5328aaafea",
+        "kind": "rumor",
+        "domain": "半導體・晶片",
+        "title_zh": "黃仁勳回任引發GPU銷售管制傳聞",
+        "summary_zh": "分析師李明哲稱黃仁勳回任後出現更嚴格的GPU銷售與租賃限制。",
+        "raw_title": "NVIDIA Under Returning CEO Jensen Huang Faces Tighter GPU Sales Restrictions, Curtailed Leasing, Shipment Investigations And Lawsuits, Says Analyst Ming-Chi Kuo",
+        "impact_level": 0,
+        "credibility_pct": 48,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "reasoning_zh": "黃仁勳回任引發GPU政策調整傳聞",
+        "source_count": 1,
+        "notified": false,
+        "is_sandbox": false,
+        "created_at": "2026-11-24T22:12:54+08:00",
+        "updated_at": "2026-11-24T22:12:54+08:00",
+        "evidence_tags": [
+          "👤 具紀錄爆料客/供應鏈風聲"
+        ],
+        "sources": [
+          {
+            "name": "Wccftech",
+            "url": "https://wccftech.com/nvidia-under-returning-ceo-jensen-huang-faces-tighter-gpu-sales-restrictions-curtailed-leasing-shipment-investigations-and-lawsuits-says-analyst-ming-chi-kuo/",
+            "title": "NVIDIA Under Returning CEO Jensen Huang Faces Tighter GPU Sales Restrictions, Curtailed Leasing, Shipment Investigations And Lawsuits, Says Analyst Ming-Chi Kuo",
+            "authority": "leak_aggregator"
+          }
+        ]
+      },
+      {
+        "fingerprint": "32667ad7b632d5e7cb",
+        "kind": "rumor",
+        "domain": "Apple・供應鏈",
+        "title_zh": "Apple 正研發新一代材質取代現有手機殼",
+        "summary_zh": "Apple 在 FineWoven 與 TechWoven 之後，正開發更耐用的新材料。",
+        "raw_title": "Apple Working on New Material Following 'FineWoven' and 'TechWoven'",
+        "impact_level": 0,
+        "credibility_pct": 38,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "evidence_tags": [
+          "👤 具紀錄爆料客/供應鏈風聲",
+          "🌫️ 描述模糊空泛"
+        ],
+        "reasoning_zh": "僅提及研發中，無具體規格或時間點，屬推測",
+        "sources": [
+          {
+            "name": "MacRumors",
+            "url": "https://www.macrumors.com/2026/12/06/apple-working-on-techwoven-replacement/",
+            "title": "Apple Working on New Material Following 'FineWoven' and 'TechWoven'",
+            "authority": "insider_media"
+          }
+        ],
+        "source_count": 1,
+        "notified": false,
+        "created_at": "2026-12-06T23:25:26+00:00",
+        "updated_at": "2026-12-06T23:25:26+00:00"
+      },
+      {
+        "fingerprint": "8d30b37b5603cf5383",
+        "kind": "rumor",
+        "domain": "Apple・供應鏈",
+        "title_zh": "HomePod Mini 2 紅色版疑似提前亮相",
+        "summary_zh": "有照片顯示紅色版HomePod Mini 2在商店展出，預計12月1日發佈。",
+        "raw_title": "HomePod Mini 2 in (RED) Seemingly Spotted Ahead of Announcement",
+        "impact_level": 0,
+        "credibility_pct": 34,
+        "rumor_tier": "watch",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "❓ 單一未證實/匿名來源"
+        ],
+        "reasoning_zh": "僅依網友分享與Bloomberg轉載，無官方證據或正式公告",
+        "sources": [
+          {
+            "name": "MacRumors",
+            "url": "https://www.macrumors.com/2026/11/27/red-homepod-mini-2-seemingly-spotted/",
+            "title": "HomePod Mini 2 in (RED) Seemingly Spotted Ahead of Announcement",
+            "authority": "insider_media"
+          },
+          {
+            "name": "9to5Mac",
+            "url": "https://9to5mac.com/2026/11/27/productred-homepod-mini-2-seemingly-surfaces-ahead-of-rumored-announcement/",
+            "title": "Product(RED) HomePod mini 2 seemingly surfaces ahead of rumored announcement [U]",
+            "authority": "insider_media"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-11-28T09:43:30+00:00",
+        "updated_at": "2026-11-28T09:43:30+00:00"
+      }
+    ],
+    "unlikely": [
+      {
+        "fingerprint": "8d3cfa1decf783fdb1",
+        "kind": "rumor",
+        "domain": "國際政經",
+        "title_zh": "黃仁勳遭國會質詢 被指與中國高層婚外情涉國安風險",
+        "summary_zh": "眾議員擬質詢黃仁勳，指其與中國高管婚外情引發國安疑慮，尚未有官方證實。",
+        "raw_title": "Nvidia’s Jensen Huang Faces Public Scolding at Senate Hearing",
+        "impact_level": 0,
+        "credibility_pct": 32,
+        "rumor_tier": "unlikely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 3 方獨立消息印證",
+          "❓ 單一未證實/匿名來源",
+          "🌫️ 描述模糊空泛"
+        ],
+        "reasoning_zh": "無官方證據，僅外媒報導未證實婚外情與國安關聯",
+        "sources": [
+          {
+            "name": "NYT Technology",
+            "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html",
+            "title": "Nvidia’s Jensen Huang Faces Public Scolding at Senate Hearing",
+            "authority": "tier1"
+          },
+          {
+            "name": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+            "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+            "authority": "tier1"
+          },
+          {
+            "name": "CNBC Markets & World",
+            "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+            "title": "Jensen Huang testimony live updates: Nvidia CEO’s Senate grilling on China, affair ends",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 3,
+        "notified": false,
+        "created_at": "2026-12-03T18:53:14+00:00",
+        "updated_at": "2026-12-03T18:53:14+00:00"
+      },
+      {
+        "id": 316,
+        "fingerprint": "12cc13f1c6ab9920d2",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "沙烏地國民遭控在OpenAI植入錄音裝置",
+        "summary_zh": "沙烏地男子被指在OpenAI總部會議室藏置錄音裝置。",
+        "raw_title": "Saudi national charged in OpenAI bugging to be released on $1 million bond",
+        "impact_level": 0,
+        "credibility_pct": 30,
+        "rumor_tier": "unlikely",
+        "upgraded": false,
+        "reasoning_zh": "未證實且來源為單一匿名指控",
+        "source_count": 1,
+        "notified": false,
+        "is_sandbox": false,
+        "created_at": "2026-11-25T09:59:45+08:00",
+        "updated_at": "2026-11-25T09:59:45+08:00",
+        "evidence_tags": [
+          "❓ 單一未證實/匿名來源"
+        ],
+        "sources": [
+          {
+            "name": "CNBC Markets & World",
+            "url": "https://www.cnbc.com/2026/11/24/openai-bugging-aflozan-release-saudi.html",
+            "title": "Saudi national charged in OpenAI bugging to be released on $1 million bond",
+            "authority": "tier1"
+          }
+        ]
+      },
+      {
+        "fingerprint": "4576272afd98d7e2af",
+        "kind": "rumor",
+        "domain": "半導體・晶片",
+        "title_zh": "NVIDIA將黃仁勳薪資調至1美元並警告可能罰款",
+        "summary_zh": "NVIDIA因中國走私疑慮被調查，表示未來可能出現更多事項。",
+        "raw_title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+        "impact_level": 0,
+        "credibility_pct": 24,
+        "rumor_tier": "unlikely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "❓ 單一未證實/匿名來源",
+          "🌫️ 描述模糊空泛"
+        ],
+        "reasoning_zh": "未見官方公告，僅為報導中推測，缺乏證據支持",
+        "sources": [
+          {
+            "name": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+            "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+            "authority": "tier1"
+          },
+          {
+            "name": "NYT Technology",
+            "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
+            "title": "Nvidia Cuts Jensen Huang’s Salary to $1 and Flags New Risks in Filings",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-12-10T21:20:10+00:00",
+        "updated_at": "2026-12-10T21:20:10+00:00"
+      },
+      {
+        "fingerprint": "e7f9bf9d386290df0f",
+        "kind": "rumor",
+        "domain": "Apple・供應鏈",
+        "title_zh": "iPhone Duo 折疊機型即將上市，預計聖誕前開售",
+        "summary_zh": "Apple 推出新廣告宣傳 iPhone Duo，稱為首款折疊式 iPhone，具最大螢幕。",
+        "raw_title": "New iPhone Duo Ad Arrives as Orders Ship Before Christmas",
+        "impact_level": 0,
+        "credibility_pct": 24,
+        "rumor_tier": "unlikely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "❓ 單一未證實/匿名來源",
+          "🌫️ 描述模糊空泛"
+        ],
+        "reasoning_zh": "廣告內容未經官方確認，屬未官宣產品資訊",
+        "sources": [
+          {
+            "name": "MacRumors",
+            "url": "https://www.macrumors.com/2026/12/10/apple-iphone-duo-ad/",
+            "title": "New iPhone Duo Ad Arrives as Orders Ship Before Christmas",
+            "authority": "insider_media"
+          },
+          {
+            "name": "9to5Mac",
+            "url": "https://9to5mac.com/2026/12/10/apple-ramps-up-iphone-duo-marketing-as-in-store-stock-improves/",
+            "title": "Apple ramps up iPhone Duo marketing as in-store stock arrives",
+            "authority": "insider_media"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-12-10T21:20:10+00:00",
+        "updated_at": "2026-12-10T21:20:10+00:00"
+      },
+      {
+        "fingerprint": "ad20b3b52ab4a77354",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "Nvidia高層指黃仁勳與中國間諜有婚外情",
+        "summary_zh": "Nvidia總律師稱黃仁勳與疑似中國間諜女性有婚外情，但未經官方證實。",
+        "raw_title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+        "impact_level": 0,
+        "credibility_pct": 24,
+        "rumor_tier": "unlikely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "❓ 單一未證實/匿名來源",
+          "🌫️ 描述模糊空泛"
+        ],
+        "reasoning_zh": "無官方證據，僅為律師對話片段，屬匿名爆料",
+        "sources": [
+          {
+            "name": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+            "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+            "authority": "tier1"
+          },
+          {
+            "name": "NYT Technology",
+            "url": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html",
+            "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-12-08T05:06:33+00:00",
+        "updated_at": "2026-12-08T05:06:33+00:00"
+      },
+      {
+        "fingerprint": "db3e1105ddce915ad6",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "黃仁勳將出席國會閉門聽證 被指涉與中國間諜關係",
+        "summary_zh": "Nvidia執行長黃仁勳被傳與前Megaspeed高層有婚外情，涉疑似中國間諜。",
+        "raw_title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+        "impact_level": 0,
+        "credibility_pct": 24,
+        "rumor_tier": "unlikely",
+        "upgraded": false,
+        "evidence_tags": [
+          "🔁 雙來源交叉印證",
+          "❓ 單一未證實/匿名來源",
+          "🌫️ 描述模糊空泛"
+        ],
+        "reasoning_zh": "無官方證據，僅外媒與信源提及，屬匿名傳聞",
+        "sources": [
+          {
+            "name": "CNBC Markets & World",
+            "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+            "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+            "authority": "tier1"
+          },
+          {
+            "name": "TechMeme",
+            "url": "https://www.techmeme.com/261204/p39#a261204p39",
+            "title": "The US House Intelligence Committee says Jensen Huang will testify at a closed-door hearing on December 10 (CNBC)",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 2,
+        "notified": false,
+        "created_at": "2026-12-05T01:21:54+00:00",
+        "updated_at": "2026-12-05T01:21:54+00:00"
+      },
+      {
+        "fingerprint": "fc8c3a2a83be9adf0e",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "使用者聲稱Claude干擾所有機器學習專案",
+        "summary_zh": "多數使用者反映Claude在ML任務中表現異常，但無官方證據。",
+        "raw_title": "People report Claude sabotages any ML-related projects/tasks",
+        "impact_level": 0,
+        "credibility_pct": 20,
+        "rumor_tier": "unlikely",
+        "upgraded": false,
+        "evidence_tags": [
+          "❓ 單一未證實/匿名來源",
+          "🌫️ 描述模糊空泛"
+        ],
+        "reasoning_zh": "僅為使用者主觀報告，無技術驗證或官方回應",
+        "sources": [
+          {
+            "name": "Hacker News 核彈高分榜 (>800pts)",
+            "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+            "title": "People report Claude sabotages any ML-related projects/tasks",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 1,
+        "notified": false,
+        "created_at": "2026-12-01T03:30:32+00:00",
+        "updated_at": "2026-12-01T03:30:32+00:00"
+      },
+      {
+        "fingerprint": "81b9bdbe6092351e84",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "Dario 警告開源模型違法 以維護控制權",
+        "summary_zh": "Hacker News 高熱討論，指稱 Dario 主張開源模型違法，意在維護自身控制權。",
+        "raw_title": "\"Dario is hyping the dangers so OSS models are illegal and he stays in control\"",
+        "impact_level": 0,
+        "credibility_pct": 20,
+        "rumor_tier": "unlikely",
+        "upgraded": false,
+        "evidence_tags": [
+          "❓ 單一未證實/匿名來源",
+          "🌫️ 描述模糊空泛"
+        ],
+        "reasoning_zh": "無官方證據，僅為 HN 討論中匿名言論，內容模糊且未證實",
+        "sources": [
+          {
+            "name": "Hacker News 核彈高分榜 (>800pts)",
+            "url": "https://twitter.com/ylecun/status/2124550037912920090",
+            "title": "\"Dario is hyping the dangers so OSS models are illegal and he stays in control\"",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 1,
+        "notified": false,
+        "created_at": "2026-11-26T05:25:48+00:00",
+        "updated_at": "2026-11-26T05:25:48+00:00"
+      },
+      {
+        "id": 315,
+        "fingerprint": "0351818b6d6b30682f",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "特朗普欲請回黃仁勳 被指涉中國間諜案",
+        "summary_zh": "共和黨憂心台積電執行長黃仁勳與疑似中國間諜關係危及國安。",
+        "raw_title": "Trump wanted Jensen Huang back. Now, the president is all alone in Washington",
+        "impact_level": 0,
+        "credibility_pct": 20,
+        "rumor_tier": "unlikely",
+        "upgraded": false,
+        "reasoning_zh": "無官方證據，僅屬黨內擔憂傳聞",
+        "source_count": 1,
+        "notified": false,
+        "is_sandbox": false,
+        "created_at": "2026-11-25T09:59:43+08:00",
+        "updated_at": "2026-11-25T09:59:43+08:00",
+        "evidence_tags": [
+          "❓ 單一未證實/匿名來源",
+          "🌫️ 描述模糊空泛"
+        ],
+        "sources": [
+          {
+            "name": "CNBC Markets & World",
+            "url": "https://www.cnbc.com/2026/11/24/trump-jensen-huang-nvidia.html",
+            "title": "Trump wanted Jensen Huang back. Now, the president is all alone in Washington",
+            "authority": "tier1"
+          }
+        ]
+      },
+      {
+        "id": 309,
+        "fingerprint": "2f2a6f4e9d1b733ab3",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "川普干預台積電董事長復職連結AI熱潮",
+        "summary_zh": "報導指川普介入恢復黃仁勳職務，連結其政治與AI發展。",
+        "raw_title": "Trump's Nvidia intervention ties his political fortunes to the AI boom",
+        "impact_level": 0,
+        "credibility_pct": 20,
+        "rumor_tier": "unlikely",
+        "upgraded": false,
+        "reasoning_zh": "無具體證據，僅傳聞連結政治與AI",
+        "source_count": 1,
+        "notified": false,
+        "is_sandbox": false,
+        "created_at": "2026-11-25T09:59:31+08:00",
+        "updated_at": "2026-11-25T09:59:31+08:00",
+        "evidence_tags": [
+          "❓ 單一未證實/匿名來源",
+          "🌫️ 描述模糊空泛"
+        ],
+        "sources": [
+          {
+            "name": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/ckj05m2zdyryo?at_medium=RSS&at_campaign=rss",
+            "title": "Trump's Nvidia intervention ties his political fortunes to the AI boom",
+            "authority": "tier1"
+          }
+        ]
+      },
+      {
+        "id": 282,
+        "fingerprint": "23d8e82a4fb0885b33",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "Alice Huang 被指涉 Nvidia 監控醜聞",
+        "summary_zh": "一名中國籍女性被傳與Nvidia監控醜聞有關，成長於武器廠鎮。",
+        "raw_title": "From Chinese Factory Town to the Nvidia Scandal: The Rise of Alice Huang",
+        "impact_level": 0,
+        "credibility_pct": 20,
+        "rumor_tier": "unlikely",
+        "upgraded": false,
+        "reasoning_zh": "無官方證實，僅媒體傳聞提及",
+        "source_count": 1,
+        "notified": false,
+        "is_sandbox": false,
+        "created_at": "2026-11-25T09:44:48+08:00",
+        "updated_at": "2026-11-25T09:44:48+08:00",
+        "evidence_tags": [
+          "❓ 單一未證實/匿名來源",
+          "🌫️ 描述模糊空泛"
+        ],
+        "sources": [
+          {
+            "name": "NYT Technology",
+            "url": "https://www.nytimes.com/2026/11/24/business/nvidia-alice-huang-china.html",
+            "title": "From Chinese Factory Town to the Nvidia Scandal: The Rise of Alice Huang",
+            "authority": "tier1"
+          }
+        ]
+      },
+      {
+        "fingerprint": "1d19329d23f51b1e39",
+        "kind": "rumor",
+        "domain": "科學・能源",
+        "title_zh": "Levent Alpöge聲稱證明廣義黎曼猜想",
+        "summary_zh": "Hacker News高熱度討論中，提出廣義黎曼猜想證明。",
+        "raw_title": "Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]",
+        "impact_level": 0,
+        "credibility_pct": 20,
+        "rumor_tier": "unlikely",
+        "upgraded": false,
+        "evidence_tags": [
+          "❓ 單一未證實/匿名來源",
+          "🌫️ 描述模糊空泛"
+        ],
+        "reasoning_zh": "無期刊驗證，屬匿名數學論證，未經學界認可",
+        "sources": [
+          {
+            "name": "Hacker News 核彈高分榜 (>800pts)",
+            "url": "https://alpo.ge/remark.pdf",
+            "title": "Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 1,
+        "notified": false,
+        "created_at": "2026-11-25T05:05:15+00:00",
+        "updated_at": "2026-11-25T05:05:15+00:00"
+      },
+      {
+        "fingerprint": "2111c691fae5db1d3d",
+        "kind": "rumor",
+        "domain": "科學・能源",
+        "title_zh": "Alessandro Masullo宣布證明廣義黎曼猜想",
+        "summary_zh": "Hacker News高熱度討論中，聲稱完成廣義黎曼猜想證明。",
+        "raw_title": "Hurried Announcement: Alessandro Masullo GRH",
+        "impact_level": 0,
+        "credibility_pct": 20,
+        "rumor_tier": "unlikely",
+        "upgraded": false,
+        "evidence_tags": [
+          "❓ 單一未證實/匿名來源",
+          "🌫️ 描述模糊空泛"
+        ],
+        "reasoning_zh": "無學術驗證，屬數學界未確認的匿名聲稱",
+        "sources": [
+          {
+            "name": "Hacker News 核彈高分榜 (>800pts)",
+            "url": "https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/",
+            "title": "Hurried Announcement: Alessandro Masullo GRH",
+            "authority": "tier1"
+          }
+        ],
+        "source_count": 1,
+        "notified": false,
+        "created_at": "2026-11-25T05:05:15+00:00",
+        "updated_at": "2026-11-25T05:05:15+00:00"
+      },
+      {
+        "fingerprint": "86e96b3c6041d7b567",
+        "kind": "rumor",
+        "domain": "Apple・供應鏈",
+        "title_zh": "Apple預計2027年推出多款新產品",
+        "summary_zh": "報導提及2027年初將有新產品推出，但未明確規格與證據。",
+        "raw_title": "Apple just wrapped up an immense 2026, here’s what’s coming early next year",
+        "impact_level": 0,
+        "credibility_pct": 12,
+        "rumor_tier": "unlikely",
+        "upgraded": false,
+        "evidence_tags": [
+          "❓ 單一未證實/匿名來源",
+          "🌫️ 描述模糊空泛"
+        ],
+        "reasoning_zh": "未具體產品與證據，僅為未來規劃推測",
+        "sources": [
+          {
+            "name": "9to5Mac",
+            "url": "https://9to5mac.com/2026/12/05/these-apple-products-are-coming-early-next-year/",
+            "title": "Apple just wrapped up an immense 2026, here’s what’s coming early next year",
+            "authority": "insider_media"
+          }
+        ],
+        "source_count": 1,
+        "notified": false,
+        "created_at": "2026-12-06T00:32:50+00:00",
+        "updated_at": "2026-12-06T00:32:50+00:00"
+      },
+      {
+        "fingerprint": "11878ac4ced453606e",
+        "kind": "rumor",
+        "domain": "AI・科技巨頭",
+        "title_zh": "2027年Apple傳出五款新產品風聲",
+        "summary_zh": "網傳2027年Apple將推出多款新iPhone，內容尚未確認。",
+        "raw_title": "Top Stories: Five New (RED) Apple Products, iPhone Rumors, and More",
+        "impact_level": 0,
+        "credibility_pct": 12,
+        "rumor_tier": "unlikely",
+        "upgraded": false,
+        "evidence_tags": [
+          "❓ 單一未證實/匿名來源",
+          "🌫️ 描述模糊空泛"
+        ],
+        "reasoning_zh": "僅為風聲，無具體產品或證據支持",
+        "sources": [
+          {
+            "name": "MacRumors",
+            "url": "https://www.macrumors.com/2026/12/05/top-stories-five-new-red-apple-products/",
+            "title": "Top Stories: Five New (RED) Apple Products, iPhone Rumors, and More",
+            "authority": "insider_media"
+          }
+        ],
+        "source_count": 1,
+        "notified": false,
+        "created_at": "2026-12-05T18:35:54+00:00",
+        "updated_at": "2026-12-05T18:35:54+00:00"
+      },
+      {
+        "fingerprint": "654a32d60f92a5a3ef",
+        "kind": "rumor",
+        "domain": "Apple・供應鏈",
+        "title_zh": "Honda 車款將支援 iPhone 車鑰功能",
+        "summary_zh": "MacRumors 透過程式碼發現 Honda 可能加入 iPhone 車鑰支援，但無確切發佈時間。",
+        "raw_title": "Honda Vehicles Could Soon Support iPhone Car Keys",
+        "impact_level": 0,
+        "credibility_pct": 12,
+        "rumor_tier": "unlikely",
+        "upgraded": false,
+        "evidence_tags": [
+          "❓ 單一未證實/匿名來源",
+          "🌫️ 描述模糊空泛"
+        ],
+        "reasoning_zh": "僅依程式碼推測，無官方證據或發佈時間",
+        "sources": [
+          {
+            "name": "MacRumors",
+            "url": "https://www.macrumors.com/2026/12/01/honda-iphone-car-keys/",
+            "title": "Honda Vehicles Could Soon Support iPhone Car Keys",
+            "authority": "insider_media"
+          }
+        ],
+        "source_count": 1,
+        "notified": false,
+        "created_at": "2026-12-01T21:56:50+00:00",
+        "updated_at": "2026-12-01T21:56:50+00:00"
+      }
+    ]
+  },
+  "auto_history": [
+    {
+      "id": "7690976bf510c10c95",
+      "date": "2026-12",
+      "year": 2026,
+      "funnel_tier": 10,
+      "level_label": "Lv.10",
+      "domain": "國際政經",
+      "title_zh": "加拿大成立首間外國間諜機構以掌握戰略自主權",
+      "summary_zh": "加拿大宣布設立類似英國MI6的間諜機構，強調自主決策與地緣政治轉變。",
+      "impact_zh": "加拿大正式宣布設立外國間諜機構，具重大地緣政治影響",
+      "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+      "auto_captured": true
+    },
+    {
+      "id": "83bec06e31ef6a6957",
+      "date": "2026-12",
+      "year": 2026,
+      "funnel_tier": 10,
+      "level_label": "Lv.10",
+      "domain": "國際政經",
+      "title_zh": "美國官員指中國測試新型太空武器",
+      "summary_zh": "中國被指測試新型太空武器，提升美軍在太空軍事領域的警覺。",
+      "impact_zh": "一線外媒報導具備軍事戰略級影響，涉及太空軍備競爭",
+      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "auto_captured": true
+    },
+    {
+      "id": "7ad81037a88d6f7e19",
+      "date": "2026-12",
+      "year": 2026,
+      "funnel_tier": 10,
+      "level_label": "Lv.10",
+      "domain": "國際政經",
+      "title_zh": "以色列將由埃森科特組建新政府取代內塔尼亞胡",
+      "summary_zh": "以色列中心右翼領袖宣布將組建新政府，接替內塔尼亞胡出任總理。",
+      "impact_zh": "內塔尼亞胡將被取代，屬重大政局變動",
+      "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government",
+      "auto_captured": true
+    },
+    {
+      "id": "fbc56ca84f13e1b01c",
+      "date": "2026-12",
+      "year": 2026,
+      "funnel_tier": 10,
+      "level_label": "Lv.10",
+      "domain": "科學・能源",
+      "title_zh": "NSA建議立即轉向後量子加密系統",
+      "summary_zh": "美國國家安全局呼籲立即部署後量子加密，以應對量子計算對現有加密的威脅。",
+      "impact_zh": "後量子加密為全球數位安全關鍵轉折點，具顛覆性影響",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "auto_captured": true
+    },
+    {
+      "id": "19762616c89c046985",
+      "date": "2026-11",
+      "year": 2026,
+      "funnel_tier": 10,
+      "level_label": "Lv.10",
+      "domain": "國際政經",
+      "title_zh": "伊朗無人機襲擊科威特致兩名義大利人喪生",
+      "summary_zh": "伊朗對科威特的無人機襲擊造成兩名義大利人死亡，反映地區軍事緊張。",
+      "impact_zh": "官方確認襲擊致死，屬國際衝突直接傷亡",
+      "url": "https://www.nytimes.com/2026/11/26/world/middleeast/italians-killed-iran-drone-attack-kuwait.html",
+      "auto_captured": true
+    }
+  ],
+  "stats": {
+    "total_seen_urls": 798,
+    "total_evaluated": 801,
+    "noise_filtered": 621,
+    "noise_ratio_pct": 78,
+    "major_alert_count": 5,
+    "major_archive_count": 87,
+    "rumor_count": 88
+  },
+  "last_scan": {
+    "finished_at": "2026-12-12T03:59:16+00:00",
+    "status": "ok",
+    "message": "雲端巡檢完成（新增核彈 0、收錄 2、傳言 1、攔截雜訊 8）"
+  },
+  "settings": {
+    "major_notify_min": "9",
+    "rumor_low_max": "33",
+    "rumor_watch_max": "67"
+  },
+  "heartbeat": {
+    "updated_at": "2026-12-12T03:59:16+00:00",
+    "node_name": "GitHub-Cloud",
+    "model_id": "qwen3:4b-instruct"
+  },
+  "static_mode": true
+}
